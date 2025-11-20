@@ -1001,7 +1001,7 @@ Modificações:
 
 Arquivos:
 - dlls/subs.cpp
-- Outros, usado no modo coop. Veja o PR ou procure na codebase.
+- Outros, usado no modo coop. Veja o commit ou procure na codebase.
 </p></details>
 
 <!-- ################# -->
