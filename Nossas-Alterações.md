@@ -100,7 +100,9 @@ Por hora, o halflife-updated incluiu todos os nossos consertos originais e a se�
 <summary>Verificar se um jogador possui qualquer munição</summary><p>
 <br/><i>Isso é necessário para desarmar totalmente o jogador em algumas partes.</i>
 
-[Commit](https://github.com/Xalalau/hu3life-updated/commit/3a53d56272699a015a68a9ebc7387ce6cdd57c0d)
+Commits:
+- [Adicionada função WeaponsResource::HasAnyAmmo()](https://github.com/Xalalau/hu3life-updated/commit/3a53d56272699a015a68a9ebc7387ce6cdd57c0d)
+- [Adicionar HasAnyAmmo no server](https://github.com/Xalalau/hu3life-updated/commit/fb3320c47492df2d6a7ca0597984ddb45bc8c338)
 
 Modificações:
 - bool CBasePlayer::HasAnyAmmo();
@@ -112,6 +114,8 @@ Retorno:
 Arquivos:
 - cl_dll/ammo.cpp
 - cl_dll/ammohistory.h
+- dlls/player.cpp
+- dlls/player.h
 </p></details>
 
 <!-- ################# -->
@@ -516,6 +520,7 @@ Commits:
 - [Base](https://github.com/Xalalau/hu3life-updated/commit/ce7afedd7ac717f354e38a1642d9113ba5e878e9)
 - [Input do chat personalizado movido para posição correta](https://github.com/Xalalau/hu3life-updated/commit/458106f83d1d68ead242fa3d6748414fbddf613e)
 - [Corrigida cor no HUD](https://github.com/Xalalau/hu3life-updated/commit/0f602566c1115b30a99038155459937114670131)
+- [Conserto da lanterna no HUD](https://github.com/Xalalau/hu3life-updated/commit/d8eb22a16ebf68efe976df57c3365d7ede5acd0f)
 
 Modificações:
 - Adicionado cores branca, um tico cinza e cinza;
@@ -616,6 +621,7 @@ Commits:
 - [Adicionar arma Cornus](https://github.com/Xalalau/hu3life-updated/commit/8e8119d0f4d66f6a5c7cd142b7a66d9d599f06b3)
 - [Corrigir um problema de animação da Cornus e adicionar um disclaimer](https://github.com/Xalalau/hu3life-updated/commits/master/?after=c2c80532752b73d37b7e0a54d1f0579c608b9f8c+69)
 - [Adicionar knife e deagle no fgd](https://github.com/Xalalau/hu3life-updated/commit/9b2f3de64a8106643808825c7acbcffdbdc142ed)
+- [Remover modificações do fgd, nós temos um separado](https://github.com/Xalalau/hu3life-updated/commit/9b91fc3c70679b2116f19f315cc69ea4db1b07af)
 
 Modificações:
 - Suporte a mira de terceira pessoa do Hu3-Life;
@@ -772,6 +778,7 @@ Commits:
 - [Adicionar skill e dano na base na knife](https://github.com/Xalalau/hu3life-updated/commit/18ec1d08386a564b8eb20a274f8500067998f635)
 - [Adicionada Latinha de Pichação](https://github.com/Xalalau/hu3life-updated/commit/86764561347eeca188e6e510772bc6a79dfc899f)
 - [Adicionar knife e deagle no fgd](https://github.com/Xalalau/hu3life-updated/commit/9b2f3de64a8106643808825c7acbcffdbdc142ed)
+- [Remover modificações do fgd, nós temos um separado](https://github.com/Xalalau/hu3life-updated/commit/9b91fc3c70679b2116f19f315cc69ea4db1b07af)
 
 Modificações:
 - Suporte a mira de terceira pessoa do Hu3-Life;
@@ -839,6 +846,7 @@ Arquivos:
 Commits:
 - [Portar pipewrench](https://github.com/Xalalau/hu3life-updated/commit/e58649909d87bc825c0e262ca75e5ca2c42e5cf1)
 - [Adicionada Vassoura Piaçava](https://github.com/Xalalau/hu3life-updated/commit/1b1cd058c2371f1a503562e2e1505a3deeaa2f32)
+- [Remover modificações do fgd, nós temos um separado](https://github.com/Xalalau/hu3life-updated/commit/9b91fc3c70679b2116f19f315cc69ea4db1b07af)
 
 Modificações:
 - Tempos de ações ajustados para as novas animações;
@@ -936,14 +944,17 @@ Arquivos:
 <summary>weapon_tripmine</summary><p>
 <br/><i>Mina Pênis de Parede.</i>
 
+Commits:
+- [Adicionada World View na Mina Pênis de Parede](https://github.com/Xalalau/hu3life-updated/commit/dfa910ff6c5182ff73338fddffe9123683af4ac4)
+- [Adicionado jato/mancha de porra na Mina Pênis de Parede](https://github.com/Xalalau/hu3life-updated/commit/0d62a3b4a675744785470824f97555e3b9e40751)
+
 Modificações:
 - Jato de porra ao invés de laser; (kkkkkkkk)
 - Mancha de porra na parede;
 - Utilização de modelo um extra para bom suporte ao modo world.
 
 Arquivos:
-- [game/server/entities/weapons/CTripmineGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CTripmineGrenade.cpp);
-- [game/shared/entities/weapons/CTripmine.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CTripmine.cpp).
+- dlls/tripmine.cpp
 </p></details>
 
 <!-- ############################################################ -->
@@ -954,11 +965,14 @@ Arquivos:
 <summary>beam</summary><p>
 <br/><i>Os lasers do HL no geral.</i>
 
+Commits:
+- [Todos os lasers foram engrossados em 50 unidades](https://github.com/Xalalau/hu3life-updated/commit/c60acb666567f0e66506e6cb73f07f0aa2af0d9c)
+
 Modificações:
 - Foram engrossados em 50 unidades. Não tem miserinha com laser nesse mod não!
 
 Arquivos:
-- [game/server/entities/effects/CBeam.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/effects/CBeam.cpp).
+- dlls/effects.cpp
 </p></details>
 
 <!-- ################# -->
@@ -966,12 +980,14 @@ Arquivos:
 <summary>foodshooter</summary><p>
 <br/><i>Espalha comidas brasileiras pelo ambiente.</i>
 
+Commits:
+- [Adicionado foodshooter](https://github.com/Xalalau/hu3life-updated/commit/ec1777d4e859cc106def9f4339d1099cd755b2fb)
+
 Modificações:
 - É apenas uma cópia do gibshooter mas que utiliza os nossos modelos de comida.
 
 Arquivos:
-- [game/server/entities/effects/CFoodShooter.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/effects/CFoodShooter.cpp);
-- [game/server/entities/effects/CFoodShooter.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/effects/CFoodShooter.h).
+- dlls/effects.cpp
 </p></details>
 
 <!-- ################# -->
@@ -979,11 +995,14 @@ Arquivos:
 <summary>func_healthcharger</summary><p>
 <br/><i>Unidade de Parede do SUS - O governo não cuida de você só na vida real, ele cuida de você no Hu3-Life também!</i>
 
+Commits:
+- [Adicionada Unidade SUS de Parede](https://github.com/Xalalau/hu3life-updated/commit/547d84e7d45452849a84835415562703ab19a912)
+
 Modificações:
 - Causa entre 7 pontos de cura ou dano no jogador a cada pulso até que não tenha mais carga no aparelho, mas sem nunca deixar a vida ficar abaixo de 1.
 
 Arquivos:
-- [game/server/entities/items/CWallHealth.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/items/CWallHealth.cpp).
+- dlls/healthkit.cpp
 </p></details>
 
 <!-- ################# -->
@@ -991,12 +1010,19 @@ Arquivos:
 <summary>func_parent</summary><p>
 <br/><i>Uma classe criada pelo nosso time.</i>
 
+Commits:
+- [Adicionar func_parent](https://github.com/Xalalau/hu3life-updated/commit/e9f3f1c3dda1820f15fcd99434066fd73292f5da)
+- [Atualizar set origin do func_parent](https://github.com/Xalalau/hu3life-updated/commit/aae001c8a3b12a94a77b03a30e4dd863e436e84f)
+
 Modificações:
 - Ao se mover, essa entidade arrasta consigo até 16 outras entidades. Ex: parede de espinhos mortal, que é composta por várias partes.
 
 Arquivos:
-- [game/server/entities/CFuncParent.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CFuncParent.cpp);
-- [game/server/entities/CFuncParent.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CFuncParent.h).
+- dlls/cbase.h
+- dlls/func_parent.cpp
+- linux/Makefile.hldll
+- projects/vs2019/hldll.vcxproj
+- projects/vs2019/hldll.vcxproj.filters
 </p></details>
 
 <!-- ################# -->
@@ -1017,11 +1043,14 @@ Arquivos:
 <summary>item_sodacan</summary><p>
 <br/><i>No Hu3-Life os refrigerantes fazem muito bem!</i>
 
+Commits:
+- [Latinhas de refri agora recuperam 50 de vida](https://github.com/Xalalau/hu3life-updated/commit/7b87bb746e8d7efd27e1a869d65333a0de974e1e)
+
 Mudanças:
 - Agora as latinhas recuperam 50 de vida - é pura saúde!
 
 Arquivos:
-- [game/server/entities/effects/CItemSoda.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/effects/CItemSoda.cpp).
+- dlls/effects.cpp
 </p></details>
 
 <!-- ################# -->
@@ -1042,6 +1071,9 @@ Arquivos:
 <summary>point_cmd</summary><p>
 <br/><i>Uma classe criada pelo nosso time.</i>
 
+Commits:
+- [Adicionado point_cmd (por](https://github.com/Xalalau/hu3life-updated/commit/5f230797e5e8a2d4b1e51a562b8fff86668e4fbd) @NickMBR [e](https://github.com/Xalalau/hu3life-updated/commit/5f230797e5e8a2d4b1e51a562b8fff86668e4fbd) @Xalalau[)](https://github.com/Xalalau/hu3life-updated/commit/5f230797e5e8a2d4b1e51a562b8fff86668e4fbd)
+
 Mudanças:
 - Executa comandos de console de acordo com um target escolhido e depois se destrói. É ativada por outra entidade (via target).
 
@@ -1053,8 +1085,7 @@ Argumentos:
    - "random client" = em um jogador qualquer.
 
 Arquivos:
-- [game/server/entities/CPointCMD.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CPointCMD.cpp);
-- [game/server/entities/CPointCMD.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CPointCMD.h).
+- dlls/subs.cpp
 </p></details>
 
 <!-- ################# -->
@@ -1062,13 +1093,15 @@ Arquivos:
 <summary>point_counter</summary><p>
 <br/><i>Uma classe criada pelo nosso time.</i>
 
+Commits:
+- [Adicionado point_counter (por](https://github.com/Xalalau/hu3life-updated/commit/4b3fd4058fd98df7da35790105495bddfccfa932) @NickMBR[)](https://github.com/Xalalau/hu3life-updated/commit/4b3fd4058fd98df7da35790105495bddfccfa932)
+
 Modificações:
 - Incrementa um número inteiro até que ele atinja certo valor e então ativa outra entidade selecionada;
 - A contagem é exibida no HUD.
 
 Arquivos:
-- [game/server/entities/CPointCounter.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CPointCounter.cpp);
-- [game/server/entities/CPointCounter.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CPointCounter.h).
+- dlls/subs.cpp
 </p></details>
 
 <!-- ################# -->
@@ -1076,19 +1109,24 @@ Arquivos:
 <summary>point_timer</summary><p>
 <br/><i>Uma classe criada pelo nosso time.</i>
 
+Commits:
+- [Adicionado point_timer (por](https://github.com/Xalalau/hu3life-updated/commit/66506597408434cd789feb351fcd004f350c6cfe) @NickMBR[)](https://github.com/Xalalau/hu3life-updated/commit/66506597408434cd789feb351fcd004f350c6cfe)
+
 Modificações:
 - Ativa entidades após certo tempo;
 - A contagem é exibida no HUD.
 
 Arquivos:
-- [game/server/entities/CPointTimer.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CPointTimer.cpp);
-- [game/server/entities/CPointTimer.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CPointTimer.h).
+- dlls/subs.cpp
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>trigger_cmd</summary><p>
 <br/><i>Uma classe criada pelo nosso time.</i>
+
+Commits:
+- [Adicionado trigger_cmd (por](https://github.com/Xalalau/hu3life-updated/commit/1351264b5aab10068ac5b061b356ed08da6be2ab) @NickMBR [e](https://github.com/Xalalau/hu3life-updated/commit/1351264b5aab10068ac5b061b356ed08da6be2ab) @Xalalau[)](https://github.com/Xalalau/hu3life-updated/commit/1351264b5aab10068ac5b061b356ed08da6be2ab)
 
 Modificações:
 - Executa comandos de console de acordo com um target escolhido e depois se destrói. É ativada quando o jogador entra em contato com ela.
@@ -1102,14 +1140,16 @@ Argumentos:
    - "random client" = em um jogador qualquer.
 
 Arquivos:
-- [game/server/entities/triggers/CTriggerCMD.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CTriggerCMD.cpp);
-- [game/server/entities/triggers/CTriggerCMD.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CTriggerCMD.h).
+- dlls/triggers.cpp
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>trigger_weapon_condition</summary><p>
 <br/><i>Uma classe criada pelo nosso time.</i>
+
+Commits:
+- [Adicionar trigger_weapon_condition](https://github.com/Xalalau/hu3life-updated/commit/c41ce24d628bf60a8a4cf838b9795618cfd93f1f)
 
 Modificações:
 - Ao ser tocada ou ativada por target, ela reage às condições de armamento presente:
@@ -1118,8 +1158,7 @@ Modificações:
    - Se ninguém tiver armas, ativamos uma terceira entidade apontada.
 
 Arquivos:
-- [game/server/entities/triggers/CTriggerWeaponCondition.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CTriggerWeaponCondition.cpp);
-- [game/server/entities/triggers/CTriggerWeaponCondition.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CTriggerWeaponCondition.h).
+- dlls/triggers.cpp
 </p></details>
 
 <!-- ############################################################ -->
@@ -1130,12 +1169,20 @@ Arquivos:
 <summary>bope_aereo</summary><p>
 <br/><i>O helicóptero do Bope.</i>
 
+Commits:
+- [Adicionado bope_aereo](https://github.com/Xalalau/hu3life-updated/commit/ee10087d56195f12fb8e9f5b4d7c4307991e72f1)
+- [Corrigir inclusão de osprey.h no projeto do windows](https://github.com/Xalalau/hu3life-updated/commit/f32d4c862723cd6de05b29c58f3b1fbda934c775)
+
 Modificações:
 - Copiamos outra entidade de avião e mudamos o modelo. Por enquanto esse helicóptero ainda tem o status de rascunho.
 
 Arquivos:
-- [game/server/entities/NPCs/CAirBope.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CAirBope.cpp);
-- [game/server/entities/NPCs/CAirBope.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CAirBope.h).
+- dlls/airbope.cpp
+- dlls/osprey.cpp
+- dlls/osprey.h
+- linux/Makefile.hldll
+- projects/vs2019/hldll.vcxproj
+- projects/vs2019/hldll.vcxproj.filters
 </p></details>
 
 <!-- ################# -->
@@ -1187,6 +1234,9 @@ Arquivos:
 <summary>monster_butano</summary><p>
 <br/><i>Depois de te perseguir nas redes sociais, o homem do gás agora vai te perseguir no Hu3-Life.</i>
 
+Commits:
+- [Adicionar monster_butano](https://github.com/Xalalau/hu3life-updated/commit/b757aab2002739563f40c387e6ccb743a14dbc67)
+
 Modificações:
 - Possui 2 modelos de botijão de gás, escolhidos aleatoriamente.
 - Possui vários sons de OLHA O GÁS! etc.;
@@ -1197,9 +1247,15 @@ Modificações:
 - Explode sozinho se demorar mais de 15 segundos correndo pelo mapa.
 
 Arquivos:
-- [game/server/entities/NPCs/CMonsterMaker.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CMonsterMaker.cpp);
-- [game/server/entities/NPCs/CButano.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CButano.cpp);
-- [game/server/entities/NPCs/CButano.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CButano.h).
+- dlls/butano.cpp
+- dlls/butano.h
+- dlls/explode.h
+- dlls/whores.h
+- dlls/zombie.cpp
+- dlls/zombie.h
+- linux/Makefile.hldll
+- projects/vs2019/hldll.vcxproj
+- projects/vs2019/hldll.vcxproj.filters
 </p></details>
 
 <!-- ################# -->
@@ -1290,18 +1346,20 @@ Arquivos:
 <summary>monster_puta_*</summary><p>
 <br/><i>Do monster_puta_1 ao monster_puta_4, putas.</i>
 
+Commits:
+- [Adicionar putas](https://github.com/Xalalau/hu3life-updated/commit/426a341aef1ffdd1fc8e8ab20b44b98ba16e9916)
+
 Modificações:
 - São clones do cientista porém modificados para carregar o modelos de putas e gemerem bastante.
 
 Arquivos:
-- [game/server/entities/NPCs/CBitch1.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch1.cpp);
-- [game/server/entities/NPCs/CBitch1.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch1.h);
-- [game/server/entities/NPCs/CBitch2.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch2.cpp);
-- [game/server/entities/NPCs/CBitch2.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch2.h);
-- [game/server/entities/NPCs/CBitch3.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch3.cpp);
-- [game/server/entities/NPCs/CBitch3.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch3.h);
-- [game/server/entities/NPCs/CBitch4.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch4.cpp);
-- [game/server/entities/NPCs/CBitch4.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBitch4.h).
+- dlls/scientist.cpp
+- dlls/scientist.h
+- dlls/whores.cpp
+- dlls/whores.h
+- linux/Makefile.hldll
+- projects/vs2019/hldll.vcxproj
+- projects/vs2019/hldll.vcxproj.filters
 </p></details>
 
 <!-- ################# -->
@@ -1335,11 +1393,14 @@ Arquivos:
 <summary>monster_snark</summary><p>
 <br/><i>Barriguinha Mole - O melhor leite para o consumo é o pasteurizado.</i>
 
+Commits:
+- [Removido limite de tempo de vida do Barriguinha Mole](https://github.com/Xalalau/hu3life-updated/commit/d44feb608bf4b19e9731281583cfcd249dc7b06a)
+
 Modificações:
 - Não morre mais por tempo.
 
 Arquivos:
-- [game/server/entities/weapons/CSqueakGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CSqueakGrenade.cpp).
+- dlls/squeakgrenade.cpp
 </p></details>
 
 <!-- ################# -->
