@@ -40,7 +40,6 @@ Agrupamos nossas alterações em "NPCs", "Comandos", "Armas", etc. Algumas alter
 - [Vida máxima ajustada para 169](https://github.com/Xalalau/hu3life-updated/commit/2c73404f156e1fe75dd6a74cf1347d6716ad18a0)
 - [Permitir monstros por padrao no multiplayer](https://github.com/Xalalau/hu3life-updated/commit/1cdca09f97c7b577410bca3adfe194d942d827cd)
 - [Mudar mensagem de desconexão do jogador](https://github.com/Xalalau/hu3life-updated/commit/e125c2b1219d7d4542a7bedcbc43e4cf0c6135d9)
-- [Fazer o gordon trocar de suit só quando ele pega um](https://github.com/Xalalau/hu3life-updated/commit/ba86ca3bfd6299f785d8440d24b19c3fb4798938)
 - [Atualizar compiler v142 para v143](https://github.com/Xalalau/hu3life-updated/commit/5b33b19809bc588e0ffa6aace2e4a66c4b72e155)
 
 <!-- ################# -->
@@ -751,11 +750,8 @@ modificações:
 <br/><i>Arma Pistola Gangster - Objeto digno de um gangster e manipulado por um deus (Gordon). Obviamente ela é sacada e usada na altura da cabeça, pois isso dá estilo às mortes dos inimigos.</i>
 
 Modificações:
-- Suporte a mira em terceira pessoa. Consulte "Modo de terceira pessoa";
-- Tempo de recarga alterado para bater com as novas animações.
+- Suporte a mira em terceira pessoa. Consulte "Modo de terceira pessoa".
 
-Arquivos:
-- [game/shared/entities/weapons/CGlock.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGlock.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -771,7 +767,7 @@ Modificações:
 - Adicionado o som "AH, QUE DELICIA" no ataque primário.
 
 Arquivos:
-- [game/shared/entities/weapons/CHandGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CHandGrenade.cpp).
+- dlls/handgrenade.cpp
 </p></details>
 
 <!-- ################# -->
@@ -997,12 +993,15 @@ Arquivos:
 <summary>info_player_coop</summary><p>
 <br/><i>Um dos nossos spawns especiais para o modo cooperativo.</i>
 
+Commits:
+- [Adicionada base atual do modo cooperativo](https://github.com/Xalalau/hu3life-updated/commit/f5e09e9dd9edbb49bc610205f51cbece5446dc05)
+
 Modificações:
 - Essa é uma entidade citada pelo código da Valve porém não implementada. Em ordem para ter um modo cooperativo funcional, nós clonamos o info_player_start e apenas trocamos seu nome.
 
 Arquivos:
-- [game/server/entities/spawnpoints/CInfoPlayerCoop.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/spawnpoints/CInfoPlayerCoop.cpp);
-- [game/server/entities/spawnpoints/CInfoPlayerCoop.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/spawnpoints/CInfoPlayerCoop.h).
+- dlls/subs.cpp
+- Outros, usado no modo coop. Veja o PR ou procure na codebase.
 </p></details>
 
 <!-- ################# -->
@@ -1025,12 +1024,15 @@ Arquivos:
 <summary>player</summary><p>
 <br/><i>Hu3-Suit.</i>
 
+Commits:
+- [Fazer o gordon trocar de suit só quando ele pega um](https://github.com/Xalalau/hu3life-updated/commit/ba86ca3bfd6299f785d8440d24b19c3fb4798938)
+
 Modificações:
 - Fazer o gordon usar o suit só quando ele pega um.
 
 Arquivos:
-- [game/server/entities/items/CItemSuit.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/items/CItemSuit.cpp);
-- [game/server/entities/player/CBasePlayer.server.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/player/CBasePlayer.server.cpp).
+- dlls/items.cpp
+- dlls/player.cpp
 </p></details>
 
 <!-- ################# -->
@@ -1174,14 +1176,16 @@ Arquivos:
 <summary>monster_bigmomma</summary><p>
 <br/><i>Bicho Piruleta - Um rapaz pelado, verde e gigante do Acre. Suas atividades são saltitar e rir. Ele é conhecido pela capacidade de defecar pequenos aliens nativos desse estado e por poder varejar bolas de porra a muitos metros de distância.</i>
 
+Commits:
+- [Ajustar ataques do Bicho Piruleta](https://github.com/Xalalau/hu3life-updated/commit/d5ffb83212ebb9335dd5600c9bf70a98ff7818b5)
+
 Modificações:
 - Posição do ataque "Bola de Porra" ajustada;
 - Pode soltar até 100 aliens;
 - Seu nível de danos sofridos foi adequado ao Hu3-Life.
 
 Arquivos:
-- [game/server/entities/NPCs/CBigMomma.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBigMomma.cpp);
-- [game/server/entities/NPCs/CBigMomma.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBigMomma.h).
+- dlls/bigmomma.cpp
 </p></details>
 
 <!-- ################# -->
@@ -1191,14 +1195,14 @@ Arquivos:
 
 Commits:
 - [Alterar bullsquid para ter um vômito cabuloso](https://github.com/Xalalau/hu3life-updated/commit/5d09960fd0798216aeb31061462528620355c8f4)
+- [Dinossauro com Vômito rápido, grande e nojento](https://github.com/Xalalau/hu3life-updated/commit/539cf02c2688fd6c4d4a0b9afa784bb739344c2f)
 
 Modificações:
 - Pancada lança os jogadores bem longe;
 - Vômito ficou rápido, grande e mais nojento.
 
 Arquivos:
-- [game/server/entities/NPCs/CBullsquid.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBullsquid.cpp);
-- [game/server/entities/NPCs/CSquidSpit.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CSquidSpit.cpp).
+- dlls/bullsquid.cpp
 </p></details>
 
 <!-- ################# -->
@@ -1250,11 +1254,14 @@ Arquivos:
 <summary>monster_houndeye</summary><p>
 <br/><i>Bicho Banana Hu3 - Animal da fauna acreana.</i>
 
+Commits:
+ - [Alterar anéis no ataque do Bicho Banana Hu3 para cores BR](https://github.com/Xalalau/hu3life-updated/commit/9bf67772f56145206fb6f9a5478156db2194833e)
+
 Modificações:
 - Solta anéis verdes ao invés de azuis. BR.
 
 Arquivos:
-- [game/server/entities/NPCs/CHoundeye.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CHoundeye.cpp).
+- dlls/houndeye.cpp
 </p></details>
 
 <!-- ################# -->
@@ -1360,25 +1367,29 @@ Arquivos:
 <summary>monster_scientist_falsificado</summary><p>
 <br/><i>Às vezes o cientista normal crasha o jogo, então "resolvemos" o problema usando essa falsificação no lugar.</i>
 
+Commits:
+- [Adicionar monster_scientist_falsificado](https://github.com/Xalalau/hu3life-updated/commit/152363e1fb611b8d66101ade41b3f4f080125c39)
+
 Modificações:
 - Carrega um modelo de cientista menos exigente para a engine.
 
 Arquivos:
-- [game/server/entities/NPCs/CScientistParaguai.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CScientistParaguai.cpp);
-- [game/server/entities/NPCs/CScientistParaguai.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CScientistParaguai.h).
+- dlls/scientist.cpp
 </p></details>
 
 <!-- ################# -->
 <details>
-<summary>monster_scientist_giant</summary><p>
+<summary>monster_scientist_gigante</summary><p>
 <br/><i>Uma versão gigantesca do nosso cientista normal.</i>
+
+Commits:
+- [Adicionar monster_scientist_gigante](https://github.com/Xalalau/hu3life-updated/commit/c952e2b17c58159cb550420287ae69f2f21ea646)
 
 Modificações:
 - Carrega um modelo de cientista aumentado em 10x.
 
 Arquivos:
-- [game/server/entities/NPCs/CScientistGiant.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CScientistGiant.cpp);
-- [game/server/entities/NPCs/CScientistGiant.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CScientistGiant.h).
+- dlls/scientist.cpp
 </p></details>
 
 <!-- ################# -->
@@ -1399,13 +1410,11 @@ Arquivos:
 <!-- ################# -->
 <details>
 <summary>monster_tripmine</summary><p>
-<br/><i>É um modelo world que criamos para a arma Mina Pênis de Parede.</i>
+<br/><i>Trocamos o modelo world para o da arma Mina Pênis de Parede.</i>
 
 Modificações:
 - A descrição diz tudo.
 
-Arquivos:
-- [game/server/entities/weapons/CTripmineGrenade.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CTripmineGrenade.cpp).
 </p></details>
 
 <br/>
