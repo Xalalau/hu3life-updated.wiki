@@ -22,10 +22,8 @@ E para ver o máximo de outputs possível, inicie o jogo pelo modo de depuraçã
 # Erro "Client.dll was not found" ou "hl.dll was not found"
 **(Nas outras plataformas aparece como _.so_ ou _.dylib_)**
 
-# RASCUNHO
-
 > [!WARNING]
-> Texto antigo!
+> RASCUNHO! Texto antigo!
 
 Até agora, na nossa experiência, esse erro só ocorre quando uma das bibliotecas não consegue encontrar alguma de suas dependências.
 
