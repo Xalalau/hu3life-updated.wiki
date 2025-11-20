@@ -38,6 +38,8 @@ Agrupamos nossas alterações em "NPCs", "Comandos", "Armas", etc. Algumas alter
 - [Estrutura do cvar_t alterada](https://github.com/Xalalau/hu3life-updated/commit/53635777b036c9951881ea21514dd9f092498ae0)
 - [Armadura máxima ajustada para 666](https://github.com/Xalalau/hu3life-updated/commit/9c953775373f3559c10a49c5a8f59e647c861ae3)
 - [Vida máxima ajustada para 169](https://github.com/Xalalau/hu3life-updated/commit/2c73404f156e1fe75dd6a74cf1347d6716ad18a0)
+- [Permitir monstros por padrao no multiplayer](https://github.com/Xalalau/hu3life-updated/commit/1cdca09f97c7b577410bca3adfe194d942d827cd)
+- [Mudar mensagem de desconexão do jogador](https://github.com/Xalalau/hu3life-updated/commit/e125c2b1219d7d4542a7bedcbc43e4cf0c6135d9)
 
 <!-- ################# -->
 <details>
@@ -587,6 +589,7 @@ Arquivos:
 
 Commits:
 - [Adicionado tiro secundário na arma banana](https://github.com/Xalalau/hu3life-updated/commit/a5794875f634f92cf1f5636f5a761b596206c6b8)
+- [Secundário da banana a joga deitada e na direcao do jogador](https://github.com/Xalalau/hu3life-updated/commit/6b0f2c12c1acf1b29e5df643b6c16ee16bf8faf5)
 
 Modificações:
 - Foi adicionado o tiro secundário, que é a capacidade do jogador varejar a banana em alguém.
@@ -615,13 +618,20 @@ Arquivos:
 <!-- ################# -->
 <details>
 <summary>weapon_eagle</summary><p>
-<br/><i>A "Cornus", antiga "Touros" - uma arma extremamente interessante! Ela funciona muito bem (como a gente quer...)!</i>
+<br/><i>A "Cornus", antiga "Touros" - uma arma extremamente interessante! Ela funciona muito bem (como a gente quer...)! Disclaimer: essa arma é um desastre de bugs.</i>
 
 Commits:
 - [Adicionar arma Cornus](https://github.com/Xalalau/hu3life-updated/commit/8e8119d0f4d66f6a5c7cd142b7a66d9d599f06b3)
 - [Corrigir um problema de animação da Cornus e adicionar um disclaimer](https://github.com/Xalalau/hu3life-updated/commits/master/?after=c2c80532752b73d37b7e0a54d1f0579c608b9f8c+69)
 - [Adicionar knife e deagle no fgd](https://github.com/Xalalau/hu3life-updated/commit/9b2f3de64a8106643808825c7acbcffdbdc142ed)
 - [Remover modificações do fgd, nós temos um separado](https://github.com/Xalalau/hu3life-updated/commit/9b91fc3c70679b2116f19f315cc69ea4db1b07af)
+- [Arma Cornus agora é realmente arremessada durante reload](https://github.com/Xalalau/hu3life-updated/commit/856cdb7482403a7f68dc3949779b4b78eef5fce8)
+- [Tempos de animações idle corrigidos na Cornus](https://github.com/Xalalau/hu3life-updated/commit/7619e348637a37e5422979343a0da6307da9e700)
+- [Arma Cornus quando cai agora aponta para qualquer lado](https://github.com/Xalalau/hu3life-updated/commit/af7ca9ad5a80e24c10d01ad75e30fd2e6a089cda)
+- [Correção na declaração de variáveis da arma Cornus](https://github.com/Xalalau/hu3life-updated/commit/f6700020336c46dad290927562e073f709dfbc80)
+- [Cornus: sincronia resolvida, diversos efeitos melhorados](https://github.com/Xalalau/hu3life-updated/commit/47e97a32f2ebdac58d72f9ae803f8fbfa91cb659)
+- [Remover CFlyingTouros::GetQuality()](https://github.com/Xalalau/hu3life-updated/commit/51983d8968c0e982992b192182020ac3c5fb21a0)
+- [Chances da cornus atirar sozinha reduzidas de entre 10% e 30% para entre 3% e 13%](https://github.com/Xalalau/hu3life-updated/commit/6a195ef04aeace6f7cbc789b24259b77b0c4f108)
 
 Modificações:
 - Suporte a mira de terceira pessoa do Hu3-Life;
@@ -682,6 +692,7 @@ Arquivos:
 - projects/vs2019/hl_cdll.vcxproj.filters
 - projects/vs2019/hldll.vcxproj
 - projects/vs2019/hldll.vcxproj.filters
+
 </p></details>
 
 <!-- ################# -->
@@ -1190,14 +1201,16 @@ Arquivos:
 <summary>monster_barnacle</summary><p>
 <br/><i>Samambaia Carnívora do Acre - Muito conhecida por ingerir carne humana.</i>
 
+Commits:
+- [Aumetar velocidade de captura de presa da samambaia do Acre](https://github.com/Xalalau/hu3life-updated/commit/bc28c5e4df2bc77c77458230d964e7138b15a430)
+
 Modificações:
 - Velocidade de puxada aumentada;
 - Sangue alterado de 25 para 1;
 - Ignora jogadores com godmod.
 
 Arquivos:
-- [game/server/entities/NPCs/CBarnacle.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBarnacle.cpp);
-- [game/server/entities/NPCs/CBarnacle.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBarnacle.h).
+- dlls/barnacle.cpp
 </p></details>
 
 <!-- ################# -->
@@ -1263,11 +1276,14 @@ Arquivos:
 <summary>monster_generic_god</summary><p>
 <br/><i>Essa função é um atalho nosso antigo e fácil para criarmos seres imorríveis, imatáveis, indestruíveis.</i>
 
+Commits:
+- [Adicionado monster_generic_god](https://github.com/Xalalau/hu3life-updated/commit/387befbe1fbcb78b8bd8922561f0015371dea4b0)
+
 Modificações:
 - Cria um monstro com sangue tão estupidamente alto que ele pode ser considerado imortal.
 
 Arquivos:
-- [game/server/entities/NPCs/CGenericMonsterGod.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CGenericMonsterGod.cpp).
+- dlls/genericmonster.cpp
 </p></details>
 
 <!-- ################# -->
@@ -1287,6 +1303,9 @@ Arquivos:
 <summary>monster_peacock</summary><p>
 <br/><i>Pavões do Acre com sede de sangue. Eles voam.</i>
 
+Commits:
+- [Adicionar monster_peacock](https://github.com/Xalalau/hu3life-updated/commit/a6dbaa3746bbc6bd343ca66c87b92625bc891972)
+
 Modificações:
 - Extremamente hostis, atacam qualquer ser vivo;
 - Normalmente erram o golpe, voando por cima das pessoas;
@@ -1294,8 +1313,11 @@ Modificações:
 - São cheios de sons, para todas as situações.
 
 Arquivos:
-- [game/server/entities/NPCs/CPeacock.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPeacock.cpp);
-- [game/server/entities/NPCs/CPeacock.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPeacock.h).
+- dlls/peacock.cpp
+- dlls/peacock.h
+- linux/Makefile.hldll
+- projects/vs2019/hldll.vcxproj
+- projects/vs2019/hldll.vcxproj.filters
 </p></details>
 
 <!-- ################# -->
@@ -1303,12 +1325,15 @@ Arquivos:
 <summary>monster_peitos_gloriosos</summary><p>
 <br/><i>Uma moça de peitos muito especiais e digitalmente animados.</i>
 
+Commits:
+- [Adicionado monster_peitos_gloriosos](https://github.com/Xalalau/hu3life-updated/commit/dea220c4e1c46b31c71473c6b8b22588881dae66)
+
 Modificações:
 - É um clone do cientista porém modificado para carregar o modelo da peitos_gloriosos e gemer bastante.
 
 Arquivos:
-- [game/server/entities/NPCs/CGloriousBreasts.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CGloriousBreasts.cpp);
-- [game/server/entities/NPCs/CGloriousBreasts.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CGloriousBreasts.h).
+- dlls/whores.cpp
+- dlls/whores.h
 </p></details>
 
 <!-- ################# -->
@@ -1316,16 +1341,18 @@ Arquivos:
 <summary>monster_pedestre_*</summary><p>
 <br/><i>monster_pedestre_1 ao 3 - Nossos cidadãos do morro.</i>
 
+Commits:
+- [Adicionar pedestres](https://github.com/Xalalau/hu3life-updated/commit/31126f1a0f5ade8f4a395ef4e0a417cd6dc5c8cf)
+
 Modificações:
 - São clones do cientista porém modificados para carregarem modelos de pedestres e falarem merdas diferentes.
 
 Arquivos:
-- [game/server/entities/NPCs/CPedestrian1.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPedestrian1.cpp);
-- [game/server/entities/NPCs/CPedestrian1.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPedestrian1.h);
-- [game/server/entities/NPCs/CPedestrian2.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPedestrian2.cpp);
-- [game/server/entities/NPCs/CPedestrian2.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPedestrian2.h);
-- [game/server/entities/NPCs/CPedestrian3.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPedestrian3.cpp);
-- [game/server/entities/NPCs/CPedestrian3.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPedestrian3.h).
+- dlls/pedestrians.cpp
+- dlls/pedestrians.h
+- linux/Makefile.hldll
+- projects/vs2019/hldll.vcxproj
+- projects/vs2019/hldll.vcxproj.filters
 </p></details>
 
 <!-- ################# -->
@@ -1333,12 +1360,18 @@ Arquivos:
 <summary>monster_planta</summary><p>
 <br/><i>Planta Carnívora da Receita Federal.</i>
 
+Commits:
+- [Adicionar monster_planta](https://github.com/Xalalau/hu3life-updated/commit/fa816f6122bf4456a7fff0b9baa2c8187df20df5)
+
 Modificações:
 - É um clone do zombie com modelo trocado para a dita planta.
 
 Arquivos:
-- [game/server/entities/NPCs/CPlant.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPlant.cpp);
-- [game/server/entities/NPCs/CPlant.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CPlant.h).
+- dlls/plant.cpp
+- dlls/plant.h
+- linux/Makefile.hldll
+- projects/vs2019/hldll.vcxproj
+- projects/vs2019/hldll.vcxproj.filters
 </p></details>
 
 <!-- ################# -->
