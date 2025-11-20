@@ -17,8 +17,6 @@ Além disso, o Hu3 iniciou como um fork do [HLEnhanced](https://github.com/SamVa
 - suporte a configurações por mapa;
 - suporte a aplicação de texture details por mapa.
 
-Por isso que demos esse passo adiante e portamos as nossas coisas de uma base para a outra, tudo de modo público e bem documentado!
-
 ## Colabore
 
 Uma das razões de estarmos disponibilizando todo esse material é para que as pessoas possam testar as nossas modificações e nos ajudar a melhorá-las. Sintam-se à vontade para clonar o repositório, fazer edições, compilar, mandar mudanças, destruir e obliterar!
