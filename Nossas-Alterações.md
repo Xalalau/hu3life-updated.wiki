@@ -298,7 +298,7 @@ Funcionamento do changelevel:
    - Toda vez que um mapa é carregado, o anterior volta ao normal. Nós não mantemos as bagunças que os jogadores fazem, apenas as suas informações pessoais. Na verdade nem nos importamos em implementar isso porque a história é linear e não há a necessidade de voltar em nenhum mapa completado.
 - As informações de changelevel só passam a existir depois de um changelevel, portanto os jogadores que acabaram de entrar terão um perfil completamente zerado e iniciarão próximo ao spawn de forma genérica, de acordo com o funcionamento deste que já foi informado aqui anteriormente;
 - A troca de nível pode ser feita manualmente executando o comando "changelevel", mas ele por si só não mantém as armas e itens dos jogadores e portanto só é útil em locais onde estes se encontram sem suit e vazios;
-- O posicionamento do sprite de changelevel normalmente é feito na origem dos info_landmark do mapa, mas se houver algum info_target de mesmo targetname de um info_landmark então o sprite vai na origem desse. Isso é útil para informar corretamente a posição de um trigger_changelevel, que pode não bater com a de um info_landmark.
+- O posicionamento do sprite de changelevel n em terceira ormalmente é feito na origem dos info_landmark do mapa, mas se houver algum info_target de mesmo targetname de um info_landmark então o sprite vai na origem desse. Isso é útil para informar corretamente a posição de um trigger_changelevel, que pode não bater com a de um info_landmark.
 
 Comandos (usamos nos arquivos .txt dos mapas):
 
@@ -591,13 +591,11 @@ Arquivos:
 <!-- ################# -->
 <details>
 <summary>weapon_357</summary><p>
-<br/><i>Arma ainda indefinida.</i>
+<br/><i>Arma de dedo do meio.</i>
 
 modificações:
-- Suporte a mira em terceira pessoa.
+- Suporte a mira em terceira pessoa. Consulte "Modo de terceira pessoa".
 
-Arquivos:
-- [game/shared/entities/weapons/CPython.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CPython.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -609,7 +607,7 @@ Commits:
 - [Crossbow velocidade aleatória no projétil](https://github.com/Xalalau/hu3life-updated/commit/11fdc21dc87097b24ab6f1d6a65425bf2b794feb)
 
 Modificações:
-- Suporte a mira em terceira pessoa;
+- Suporte a mira em terceira pessoa. Consulte "Modo de terceira pessoa";
 - Projéteis saem com velocidades aleatórias, que vão de quase parando a instantânea.
 
 Arquivos:
@@ -639,18 +637,6 @@ Arquivos:
 
 <!-- ################# -->
 <details>
-<summary>weapon_displacer</summary><p>
-<br/><i>Arma ainda indefinida.</i>
-
-modificações:
-- Suporte a mira em terceira pessoa.
-
-Arquivos:
-- [game/shared/entities/weapons/CDisplacer.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CDisplacer.cpp).
-</p></details>
-
-<!-- ################# -->
-<details>
 <summary>weapon_eagle</summary><p>
 <br/><i>A "Cornus", antiga "Touros" - uma arma extremamente interessante! Ela funciona muito bem (como a gente quer...)! Disclaimer: essa arma é um desastre de bugs.</i>
 
@@ -670,7 +656,7 @@ Commits:
 - [Refatorar Cornus (adaptada a codebase nova, ainda bugada além do normal)](https://github.com/Xalalau/hu3life-updated/commit/006ed173d9cb7a8d028491ea7db13ec1bfae272c)
 
 Modificações:
-- Suporte a mira de terceira pessoa do Hu3-Life;
+- Suporte a mira em terceira pessoa. Consulte "Modo de terceira pessoa";
 - Suporte a mensagens de chat client-side do Hu3-Life;
 - Sistema de qualidade de 1 até 9, onde 1 é péssimo. __Todas as porcentagens de mal funcionamento variam em proporção a isso!__;
 - Possíveis efeitos de defeitos:
@@ -741,7 +727,7 @@ Commits:
 - [Nerfar um pouco o ataque 1 ignorante do cajado maçom](https://github.com/Xalalau/hu3life-updated/commit/67ff55a97aa3112f388d502b6aaef7ffb97224d1)
 
 Modificações:
-- Suporte a mira de terceira pessoa do Hu3-Life;
+- Suporte a mira em terceira pessoa. Consulte "Modo de terceira pessoa";
 - O tiro primário continua sendo o laser amarelo, mas agora ele causa explosões nos alvos. Também foi aumentada a máxima quantidade de ricocheteios e o ângulo mínimo para que isso aconteça - caso o jogador acerte o mapa;
 - O tiro secundário foi modificado de forma que o jogador, ao segurar o botão direito do mouse, carrega a arma até que ela atire. A composição disso consta de 3 estágios de emissões diferentes de anéis de força (cada um com sua cor, área e dano a NPCs), que terminam em um tiro de laser vermelho com dano altíssimo (o qual fere e vareja para trás o próprio jogador, pisca a tela na cor vermelha e solta um infame som de "BRASIL IL IL IL!").
 
@@ -753,13 +739,10 @@ Arquivos:
 <!-- ################# -->
 <details>
 <summary>weapon_egon</summary><p>
-<br/><i>Arma ainda indefinida.</i>
+<br/><i>Physgun assassina.</i>
 
 modificações:
-- Suporte a mira em terceira pessoa.
-
-Arquivos:
-- [game/shared/entities/weapons/CEgon.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CEgon.cpp).
+- Suporte a mira em terceira pessoa. Consulte "Modo de terceira pessoa";
 </p></details>
 
 <!-- ################# -->
@@ -768,24 +751,11 @@ Arquivos:
 <br/><i>Arma Pistola Gangster - Objeto digno de um gangster e manipulado por um deus (Gordon). Obviamente ela é sacada e usada na altura da cabeça, pois isso dá estilo às mortes dos inimigos.</i>
 
 Modificações:
-- Suporte a mira de terceira pessoa do Hu3-Life;
+- Suporte a mira em terceira pessoa. Consulte "Modo de terceira pessoa";
 - Tempo de recarga alterado para bater com as novas animações.
 
 Arquivos:
 - [game/shared/entities/weapons/CGlock.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGlock.cpp).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>weapon_grapple</summary><p>
-<br/><i>Arma ainda indefinida.</i>
-
-modificações:
-- Suporte a mira em terceira pessoa;
-- Consertos portados de [halflife-op4-updated](https://github.com/SamVanheer/halflife-op4-updated).
-
-Arquivos:
-- [game/shared/entities/weapons/CBarnacleGrapple.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CBarnacleGrapple.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -807,13 +777,11 @@ Arquivos:
 <!-- ################# -->
 <details>
 <summary>weapon_hornetgun</summary><p>
-<br/><i>Arma ainda indefinida.</i>
+<br/><i>Privada da globo q atira faustão.</i>
 
 modificações:
-- Suporte a mira em terceira pessoa.
+- Suporte a mira em terceira pessoa. Consulte "Modo de terceira pessoa".
 
-Arquivos:
-- [game/shared/entities/weapons/CHornetGun.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CHornetGun.cpp).
 </p></details>
 
 <!-- ################# -->
@@ -830,7 +798,7 @@ Commits:
 - [Fazer ajustes para build no Windows](https://github.com/Xalalau/hu3life-updated/commit/5b33b19809bc588e0ffa6aace2e4a66c4b72e155)
 
 Modificações:
-- Suporte a mira de terceira pessoa do Hu3-Life;
+- Suporte a mira em terceira pessoa. Consulte "Modo de terceira pessoa";
 - Tempos de ações ajustados para as novas animações;
 - Ataque primário posiciona decalques no mapa. São bolinhas que em sequência formam linhas, aproximadamente;
 - Ataque primário também causa dano nos inimigos;
@@ -861,26 +829,14 @@ Arquivos:
 
 <!-- ################# -->
 <details>
-<summary>weapon_m249</summary><p>
-<br/><i>Arma ainda indefinida.</i>
-
-modificações:
-- Suporte a mira em terceira pessoa.
-
-Arquivos:
-- [game/shared/entities/weapons/CM249.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CM249.cpp).
-</p></details>
-
-<!-- ################# -->
-<details>
 <summary>weapon_mp5</summary><p>
-<br/><i>Arma ainda indefinida.</i>
+<br/><i>AK47.</i>
 
 Commits:
 - [Adicionada melhor precisão na AK 47](https://github.com/Xalalau/hu3life-updated/commit/696902490562b80ca66b7c2d2b5ed21be61d57b8)
 
 modificações:
-- Suporte a mira em terceira pessoa;
+- Suporte a mira em terceira pessoa. Consulte "Modo de terceira pessoa";
 - Precisão melhorara em 2x no multiplayer e 3x no singleplayer.
 
 Arquivos:
@@ -943,50 +899,11 @@ Arquivos:
 
 <!-- ################# -->
 <details>
-<summary>weapon_shockrifle</summary><p>
-<br/><i>Arma ainda indefinida.</i>
-
-modificações:
-- Suporte a mira em terceira pessoa.
-
-Arquivos:
-- [game/shared/entities/weapons/CShockRifle.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CShockRifle.cpp).
-</p></details>
-
-<!-- ################# -->
-<details>
 <summary>weapon_shotgun</summary><p>
-<br/><i>Arma ainda indefinida.</i>
+<br/><i>12 do Jorgin.</i>
 
 modificações:
-- Suporte a mira em terceira pessoa.
-
-Arquivos:
-- [game/shared/entities/weapons/CShotgun.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CShotgun.cpp).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>weapon_sniperrifle</summary><p>
-<br/><i>Arma ainda indefinida.</i>
-
-modificações:
-- Suporte a mira em terceira pessoa.
-
-Arquivos:
-- [game/shared/entities/weapons/CSniperRifle.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CSniperRifle.cpp).
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary>weapon_sporelauncher</summary><p>
-<br/><i>Arma ainda indefinida.</i>
-
-modificações:
-- Suporte a mira em terceira pessoa.
-
-Arquivos:
-- [game/shared/entities/weapons/CSporeLauncher.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CSporeLauncher.cpp).
+- Suporte a mira em terceira pessoa. Consulte "Modo de terceira pessoa";
 </p></details>
 
 <!-- ################# -->
