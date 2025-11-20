@@ -11,7 +11,7 @@ Nosso objetivo é criar a ultimate experiência 100% cagada 3D conhecida como [H
 
 Começamos a utilizar o GitHub porque, além da bela organização e controle oferecidos, cientistas forenses comprovaram por A + B que montando o nosso mod em cima do [halife-updated](https://github.com/twhl-community/halflife-updated) ao invés do [antigo HL1 SDK](https://github.com/ValveSoftware/halflife) nós temos compilação com ferramentas modernas, muito menos bugs e algumas melhorias de integração no código.
 
-Além disso, o Hu3 iniciou como um fork do [HLEnhanced](https://github.com/SamVanheer/HLEnhanced), onde nós desenvolvemos alterações utilizando features novas avançadas das base. A fim de não perdermos esse trabalho, portamos tudo que fizemos lá para o halife-updated, o que inclui:
+Além disso, o Hu3 iniciou como um fork do [HLEnhanced](https://github.com/SamVanheer/HLEnhanced), onde nós desenvolvemos alterações utilizando features novas avançadas dessa base. A fim de não perdermos esse trabalho, portamos tudo que fizemos lá para o halife-updated, o que inclui:
 - modo cooperativo (feito por nós mesmos) (mutiplayer ++); 
 - algumas entidades do Opposing Force;
 - suporte a configurações por mapa;
