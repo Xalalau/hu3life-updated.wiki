@@ -515,6 +515,7 @@ Arquivos:
 Commits:
 - [Base](https://github.com/Xalalau/hu3life-updated/commit/ce7afedd7ac717f354e38a1642d9113ba5e878e9)
 - [Input do chat personalizado movido para posição correta](https://github.com/Xalalau/hu3life-updated/commit/458106f83d1d68ead242fa3d6748414fbddf613e)
+- [Corrigida cor no HUD](https://github.com/Xalalau/hu3life-updated/commit/0f602566c1115b30a99038155459937114670131)
 
 Modificações:
 - Adicionado cores branca, um tico cinza e cinza;
@@ -537,18 +538,6 @@ Arquivos:
 - cl_dll/flashlight.cpp
 - cl_dll/health.cpp
 - cl_dll/hud.h
-</p></details>
-
-<!-- ################# -->
-<details>
-<summary><s>Traduções para Português brasileiro</s></summary><p>
-<br/><i>Infelizmente muitas frases importantes estão escritas em Inglês no meio do código fonte...</i>
-
-Modificações:
-- **Esse item é um rascunho**! A ideia é expor os textos em arquivos de fácil acesso, tirar do hardcoded!
-
-Arquivos:
-- [game/server/CServerGameInterface.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/CServerGameInterface.cpp). (desfeito)
 </p></details>
 
 <!-- ############################################################ -->
@@ -575,12 +564,15 @@ Arquivos:
 <summary>weapon_crossbow</summary><p>
 <br/><i>Arma Relógio 4:20 - Nossos atiradores de elite utilizam esse equipamento.</i>
 
+Commits:
+- [Crossbow velocidade aleatória no projétil](https://github.com/Xalalau/hu3life-updated/commit/11fdc21dc87097b24ab6f1d6a65425bf2b794feb)
+
 Modificações:
 - Suporte a mira em terceira pessoa;
 - Projéteis saem com velocidades aleatórias, que vão de quase parando a instantânea.
 
 Arquivos:
-- [game/shared/entities/weapons/CCrossbow.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CCrossbow.cpp)
+- dlls/crossbow.cpp
 </p></details>
 
 <!-- ################# -->
@@ -588,15 +580,19 @@ Arquivos:
 <summary>weapon_crowbar</summary><p>
 <br/><i>Dê bananadas nos seus inimigos até que eles morram!</i>
 
+Commits:
+- [Adicionado tiro secundário na arma banana](https://github.com/Xalalau/hu3life-updated/commit/a5794875f634f92cf1f5636f5a761b596206c6b8)
+
 Modificações:
 - Foi adicionado o tiro secundário, que é a capacidade do jogador varejar a banana em alguém.
 
 Arquivos:
-- [game/shared/entities/weapons/CCrowbar.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CCrowbar.cpp);
-- [game/shared/entities/weapons/CCrowbar.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CCrowbar.h)
-- [game/server/entities/weapons/CFlyingCrowbar.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingCrowbar.cpp);
-- [game/server/entities/weapons/CFlyingCrowbar.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingCrowbar.h);
-- [game/server/entities/weapons/CWeaponBox.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CWeaponBox.cpp).
+- dlls/crowbar.cpp
+- dlls/flyingcrowbar.cpp
+- dlls/weapons.cpp
+- dlls/weapons.h
+- linux/Makefile.hldll
+- projects/vs2019/hldll.vcxproj
 </p></details>
 
 <!-- ################# -->
@@ -615,6 +611,11 @@ Arquivos:
 <details>
 <summary>weapon_eagle</summary><p>
 <br/><i>A "Cornus", antiga "Touros" - uma arma extremamente interessante! Ela funciona muito bem (como a gente quer...)!</i>
+
+Commits:
+- [Adicionar arma Cornus](https://github.com/Xalalau/hu3life-updated/commit/8e8119d0f4d66f6a5c7cd142b7a66d9d599f06b3)
+- [Corrigir um problema de animação da Cornus e adicionar um disclaimer](https://github.com/Xalalau/hu3life-updated/commits/master/?after=c2c80532752b73d37b7e0a54d1f0579c608b9f8c+69)
+- [Adicionar knife e deagle no fgd](https://github.com/Xalalau/hu3life-updated/commit/9b2f3de64a8106643808825c7acbcffdbdc142ed)
 
 Modificações:
 - Suporte a mira de terceira pessoa do Hu3-Life;
@@ -652,13 +653,29 @@ Comandos (auxiliares, sem efeitos se usados manualmente):
 - ```hu3_touros_municao_sync``` = Sincronida da municao primaria continuamente.
 
 Arquivos:
-- [game/server/entities/weapons/CFlyingTourosSecondary.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingTourosSecondary.cpp);
-- [game/server/entities/weapons/CFlyingTourosSecondary.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingTourosSecondary.h);
-- [game/server/entities/weapons/CWeaponBox.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CWeaponBox.cpp);
-- [game/server/entities/weapons/CFlyingTouros.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingTouros.cpp);
-- [game/server/entities/weapons/CFlyingTouros.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/weapons/CFlyingTouros.h);
-- [game/shared/entities/weapons/CDesertEagle.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CDesertEagle.cpp);
-- [game/shared/entities/weapons/CDesertEagle.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CDesertEagle.h).
+- cl_dll/ev_hldm.cpp
+- cl_dll/ev_hldm.h
+- cl_dll/hl/hl_events.cpp
+- cl_dll/hl/hl_weapons.cpp
+- dlls/cdll_dll.h
+- dlls/combat.cpp
+- dlls/deserteagle.cpp
+- dlls/flyingtouros.cpp
+- dlls/flyingtourossecondary.cpp
+- dlls/game.cpp
+- dlls/game.h
+- dlls/gamerules.cpp
+- dlls/multiplay_gamerules.cpp
+- dlls/player.cpp
+- dlls/skill.h
+- dlls/weapons.cpp
+- dlls/weapons.h
+- linux/Makefile.hl_cdll
+- linux/Makefile.hldll
+- projects/vs2019/hl_cdll.vcxproj
+- projects/vs2019/hl_cdll.vcxproj.filters
+- projects/vs2019/hldll.vcxproj
+- projects/vs2019/hldll.vcxproj.filters
 </p></details>
 
 <!-- ################# -->
@@ -666,14 +683,17 @@ Arquivos:
 <summary>weapon_gauss</summary><p>
 <br/><i>Cajado Maçom Supremo - Uma relíquia mágica da maçonaria, com grande poder de destruição.</i>
 
+Commits:
+- [Adicionado Cajado Maçom Supremo](https://github.com/Xalalau/hu3life-updated/commit/5be79127c0f55e1b68011618b25d376b01cdef01)
+
 Modificações:
 - Suporte a mira de terceira pessoa do Hu3-Life;
 - O tiro primário continua sendo o laser amarelo, mas agora ele causa explosões nos alvos. Também foi aumentada a máxima quantidade de ricocheteios e o ângulo mínimo para que isso aconteça - caso o jogador acerte o mapa;
 - O tiro secundário foi modificado de forma que o jogador, ao segurar o botão direito do mouse, carrega a arma até que ela atire. A composição disso consta de 3 estágios de emissões diferentes de anéis de força (cada um com sua cor, área e dano a NPCs), que terminam em um tiro de laser vermelho com dano altíssimo (o qual fere e vareja para trás o próprio jogador, pisca a tela na cor vermelha e solta um infame som de "BRASIL IL IL IL!").
 
 Arquivos:
-- [game/shared/entities/weapons/CGauss.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGauss.cpp);
-- [game/shared/entities/weapons/CGauss.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGauss.h).
+- dlls/gauss.cpp
+- dlls/weapons.h
 </p></details>
 
 <!-- ################# -->
@@ -719,6 +739,9 @@ Arquivos:
 <summary>weapon_handgrenade</summary><p>
 <br/><i>Feijoada - Um produto brasileiro.</i>
 
+Commits:
+- [Adicionado som de delícia na arma Feijoada Explosiva](https://github.com/Xalalau/hu3life-updated/commit/ee065cab1c3a5079affd877a057553dfc9c6f531)
+
 Modificações:
 - Tempos de ações ajustados para as novas animações;
 - Adicionado o som "AH, QUE DELICIA" no ataque primário.
@@ -744,6 +767,12 @@ Arquivos:
 <summary>weapon_knife</summary><p>
 <br/><i>A Latinha da Pichação profissional dos vagabundos.</i>
 
+Commits:
+- [Portar weapon_knife](https://github.com/Xalalau/hu3life-updated/commit/8c2f3a85e67053543dcbae33a4cd856a691f7ff7)
+- [Adicionar skill e dano na base na knife](https://github.com/Xalalau/hu3life-updated/commit/18ec1d08386a564b8eb20a274f8500067998f635)
+- [Adicionada Latinha de Pichação](https://github.com/Xalalau/hu3life-updated/commit/86764561347eeca188e6e510772bc6a79dfc899f)
+- [Adicionar knife e deagle no fgd](https://github.com/Xalalau/hu3life-updated/commit/9b2f3de64a8106643808825c7acbcffdbdc142ed)
+
 Modificações:
 - Suporte a mira de terceira pessoa do Hu3-Life;
 - Tempos de ações ajustados para as novas animações;
@@ -754,13 +783,24 @@ Modificações:
 - 3% de chance de executar o som "Eu pichava sim e curtia muito..." durante ataque primário ou secundário.
 
 Arquivos:
-- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.cpp);
-- [game/client/ui/hud/CHudAmmo.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.h);
-- [game/server/Decals.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Decals.cpp);
-- [game/shared/entities/weapons/CKnife.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.cpp);
-- [game/shared/entities/weapons/CKnife.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.h);
-- [game/server/UserMessages.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/UserMessages.cpp);
-- [game/server/UserMessages.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/UserMessages.h).
+- cl_dll/ev_hldm.cpp
+- cl_dll/ev_hldm.h
+- cl_dll/hl/hl_events.cpp
+- cl_dll/hl/hl_weapons.cpp
+- dlls/cdll_dll.h
+- dlls/gamerules.cpp
+- dlls/knife.cpp
+- dlls/player.cpp
+- dlls/skill.h
+- dlls/weapons.cpp
+- dlls/weapons.h
+- linux/Makefile.hl_cdll
+- linux/Makefile.hldll
+- projects/vs2019/hl_cdll.vcxproj
+- projects/vs2019/hl_cdll.vcxproj.filters
+- projects/vs2019/hldll.vcxproj
+- projects/vs2019/hldll.vcxproj.filters
+
 </p></details>
 
 <!-- ################# -->
@@ -780,18 +820,25 @@ Arquivos:
 <summary>weapon_mp5</summary><p>
 <br/><i>Arma ainda indefinida.</i>
 
+Commits:
+- [Adicionada melhor precisão na AK 47](https://github.com/Xalalau/hu3life-updated/commit/696902490562b80ca66b7c2d2b5ed21be61d57b8)
+
 modificações:
 - Suporte a mira em terceira pessoa;
 - Precisão melhorara em 2x no multiplayer e 3x no singleplayer.
 
 Arquivos:
-- [game/shared/entities/weapons/CMP5.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CMP5.cpp).
+- dlls/mp5.cpp
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>weapon_pipewrench</summary><p>
 <br/><i>Vassouras nos lembram Feminismo e Exército Brasileiro.</i>
+
+Commits:
+- [Portar pipewrench](https://github.com/Xalalau/hu3life-updated/commit/e58649909d87bc825c0e262ca75e5ca2c42e5cf1)
+- [Adicionada Vassoura Piaçava](https://github.com/Xalalau/hu3life-updated/commit/1b1cd058c2371f1a503562e2e1505a3deeaa2f32)
 
 Modificações:
 - Tempos de ações ajustados para as novas animações;
@@ -800,7 +847,25 @@ Modificações:
 - Ataque secundário joga o oponente bem longe. Caso o jogador segure o botão do mouse, o ataque se mantém preparado.
 
 Arquivos:
-- [game/shared/entities/weapons/CPipewrench.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CPipewrench.cpp).
+- cl_dll/ev_hldm.cpp
+- cl_dll/ev_hldm.h
+- cl_dll/hl/hl_events.cpp
+- cl_dll/hl/hl_weapons.cpp
+- dlls/cdll_dll.h
+- dlls/game.cpp
+- dlls/gamerules.cpp
+- dlls/pipewrench.cpp
+- dlls/player.cpp
+- dlls/skill.h
+- dlls/weapons.cpp
+- dlls/weapons.h
+- fgd/halflife.fgd
+- linux/Makefile.hl_cdll
+- linux/Makefile.hldll
+- projects/vs2019/hl_cdll.vcxproj
+- projects/vs2019/hl_cdll.vcxproj.filters
+- projects/vs2019/hldll.vcxproj
+- projects/vs2019/hldll.vcxproj.filters
 </p></details>
 
 <!-- ################# -->
@@ -808,11 +873,14 @@ Arquivos:
 <summary>weapon_satchel</summary><p>
 <br/><i>Churrasqueira Controle Remoto.</i>
 
+Commits:
+- [Adicionada arma Churrasqueira Controle Remoto](https://github.com/Xalalau/hu3life-updated/commit/c32f1adb79040959a116c5f9c1258087d80bb2cd)
+
 Modificações:
 - Adicionado o som "Aperta o número 1, liga".
 
 Arquivos:
-- [game/shared/entities/weapons/CSatchel.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CSatchel.cpp).
+- dlls/satchel.cpp
 </p></details>
 
 <!-- ################# -->
