@@ -1,26 +1,3 @@
-# Estrutura de pastas
-
-No explorador da solução não são todos os itens que nos interessam. A seguir está uma lista de locais importantes e algumas coisas que vocês podem encontrar dentro deles:
-
-- **Cliente**: "*client/game/client*"
-   - HUD;
-   - Câmera;
-   - Input
-   - ...
-- **Compartilhado**: "*client/game/shared*" ou "*hl/game/shared*" (são a mesma pasta)
-   - Armas;
-   - Importantes definições de jogador;
-   - ...
-- **Servidor**: "*hl/game/server*"
-   - Regras de jogo;
-   - Save, load;
-   - Quase todas as entidades usadas em mapas (como NPCs);
-   - Controles de física, decalques, sprites...;
-   - Definições de danos, amizade, cheiro...;
-   - ...
-
-Há muito código distribuído entre os escopos e às vezes presente em todos eles, então fica difícil determinar exatamente o que está onde. Você vai ter que explorar os arquivos. Aliás, nós da equipe do Hu3 *não sabemos* de boa parte do que tem aí.
-
 # Console outputs
 
 Essa é a função para imprimir mensagens no console:
@@ -45,7 +22,10 @@ E para ver o máximo de outputs possível, inicie o jogo pelo modo de depuraçã
 # Erro "Client.dll was not found" ou "hl.dll was not found"
 **(Nas outras plataformas aparece como _.so_ ou _.dylib_)**
 
-RASCUNHO
+# RASCUNHO
+
+> [!WARNING]
+> Texto antigo!
 
 Até agora, na nossa experiência, esse erro só ocorre quando uma das bibliotecas não consegue encontrar alguma de suas dependências.
 
