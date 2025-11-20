@@ -207,7 +207,7 @@ Arquivos:
 
 Commits:
 - [Implementação](https://github.com/Xalalau/hu3life-updated/commit/edcdb1d69228667dbf1ce53815f25bcc3464cc73)
-- [Conserto](https://github.com/Xalalau/hu3life-updated/commit/fdc52a13da69833587d15cc62aff0e6c9da10288)
+- [Conserto na declaração](https://github.com/Xalalau/hu3life-updated/commit/fdc52a13da69833587d15cc62aff0e6c9da10288)
 
 Modificações:
 - Remove todas as armas e itens do todos os jogadores.
@@ -275,7 +275,7 @@ Arquivos:
 <br/><i>Jogar sozinho não é bom o suficiente e depender do Sven Coop é impossível graças a nossa escolha de usar o HLEnhanced, então fomos em frente e programamos o nosso próprio modo cooperativo.</i>
 
 Commits:
-- [Base](https://github.com/Xalalau/hu3life-updated/commit/f5e09e9dd9edbb49bc610205f51cbece5446dc05)
+- [Implementação](https://github.com/Xalalau/hu3life-updated/commit/f5e09e9dd9edbb49bc610205f51cbece5446dc05)
 - [Removidos hacks de contar munição negativa](https://github.com/Xalalau/hu3life-updated/commit/dde3e18e6d2daf1b27482ec6bad2947083a78430) (bug do repositório antigo)
 
 Gestão de nomes dos jogadores:
@@ -513,7 +513,7 @@ Arquivos:
 <br/><i>O local certo para praticar spam!</i>
 
 Commits:
-- [Base](https://github.com/Xalalau/hu3life-updated/commit/75cbbc793a9d7e7ed36305ba77b0109e59a2235e)
+- [Implementação](https://github.com/Xalalau/hu3life-updated/commit/75cbbc793a9d7e7ed36305ba77b0109e59a2235e)
 - [Consertar crash](https://github.com/Xalalau/hu3life-updated/commit/bac86a31ba02336c0437810d4c89b6632b8bc605)
 
 Modificações:
@@ -553,7 +553,7 @@ Arquivos:
 <br/><i>O visor do Hu3 Suit jamais poderia ser igual ao do hev-suit!</i>
 
 Commits:
-- [Base](https://github.com/Xalalau/hu3life-updated/commit/ce7afedd7ac717f354e38a1642d9113ba5e878e9)
+- [Implementação](https://github.com/Xalalau/hu3life-updated/commit/ce7afedd7ac717f354e38a1642d9113ba5e878e9)
 - [Input do chat personalizado movido para posição correta](https://github.com/Xalalau/hu3life-updated/commit/458106f83d1d68ead242fa3d6748414fbddf613e)
 - [Corrigida cor no HUD](https://github.com/Xalalau/hu3life-updated/commit/0f602566c1115b30a99038155459937114670131)
 - [Conserto da lanterna no HUD](https://github.com/Xalalau/hu3life-updated/commit/d8eb22a16ebf68efe976df57c3365d7ede5acd0f)
