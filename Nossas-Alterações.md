@@ -40,13 +40,17 @@ Agrupamos nossas alterações em "NPCs", "Comandos", "Armas", etc. Algumas alter
 - [Vida máxima ajustada para 169](https://github.com/Xalalau/hu3life-updated/commit/2c73404f156e1fe75dd6a74cf1347d6716ad18a0)
 - [Permitir monstros por padrao no multiplayer](https://github.com/Xalalau/hu3life-updated/commit/1cdca09f97c7b577410bca3adfe194d942d827cd)
 - [Mudar mensagem de desconexão do jogador](https://github.com/Xalalau/hu3life-updated/commit/e125c2b1219d7d4542a7bedcbc43e4cf0c6135d9)
+- [Fazer o gordon trocar de suit só quando ele pega um](https://github.com/Xalalau/hu3life-updated/commit/ba86ca3bfd6299f785d8440d24b19c3fb4798938)
+- [Atualizar compiler v142 para v143](https://github.com/Xalalau/hu3life-updated/commit/5b33b19809bc588e0ffa6aace2e4a66c4b72e155)
 
 <!-- ################# -->
 <details>
 <summary>NPCs agora podem ficar imortais com a flag "Godmode"</summary><p>
 <br/><i>Alguns NPCs não devem morrer.</i>
 
-[Commit](https://github.com/Xalalau/hu3life-updated/commit/a3750b9a2515f0b54f2fd5177ae81ad5cf10c64c)
+Commits:
+- [Adicionada flag de Godmode para NPCs](https://github.com/Xalalau/hu3life-updated/commit/a3750b9a2515f0b54f2fd5177ae81ad5cf10c64c)
+- [Fazer ajustes para build no Windows](https://github.com/Xalalau/hu3life-updated/commit/5b33b19809bc588e0ffa6aace2e4a66c4b72e155)
 
 Modificações:
 - Para fazer um monstro imortal nós usávamos nossa entidade monster_generic_god, mas conforme ficamos melhores acabamos criando essa flag para expandir tal funcionalidade.
@@ -85,6 +89,32 @@ Note que para usar o ```hu3_sync_ply_var``` não basta apenas escrever essa linh
 Arquivos:
 - dlls/client.cpp
 - outros
+</p></details>
+
+<!-- ################# -->
+<details>
+<summary>Portar funcionalidade de rodar comandos por mapa em arquivos txt</summary><p>
+<br/><i>Direto do HL3Enhanced.</i>
+
+Modificações:
+- Ao começar um mapa, comandos são executados automaticamente.
+
+Commits:
+- [Base do modo cooperativo](https://github.com/Xalalau/hu3life-updated/commit/f5e09e9dd9edbb49bc610205f51cbece5446dc05)
+- [Fazer ajustes para build no Windows](https://github.com/Xalalau/hu3life-updated/commit/5b33b19809bc588e0ffa6aace2e4a66c4b72e155)
+
+Como usar:
+- Basta colocar um arquivo txt com o nome do mapa e comandos nele no formato "comando" "valor", 1 comando por linha. Ao começar o mapa, os comandos são executado.
+- Exemplo, c0a0.txt: 
+"coop_train_spawnpoint" "train"
+"coop_train_delay" "6"
+"coop_remove" "bill;audiomm"
+"sp_remove" "audiomm_coop"
+"coop_force_changelevel" "1"
+"coop_train_startspeed" "200"
+
+Arquivos:
+- dlls/world.cpp (LoadAndRunMapCommands())
 </p></details>
 
 <!-- ############################################################ -->
@@ -632,6 +662,8 @@ Commits:
 - [Cornus: sincronia resolvida, diversos efeitos melhorados](https://github.com/Xalalau/hu3life-updated/commit/47e97a32f2ebdac58d72f9ae803f8fbfa91cb659)
 - [Remover CFlyingTouros::GetQuality()](https://github.com/Xalalau/hu3life-updated/commit/51983d8968c0e982992b192182020ac3c5fb21a0)
 - [Chances da cornus atirar sozinha reduzidas de entre 10% e 30% para entre 3% e 13%](https://github.com/Xalalau/hu3life-updated/commit/6a195ef04aeace6f7cbc789b24259b77b0c4f108)
+- [Corrigir algumas discrepâncias no port da Cornus (arma ainda não funcional)](https://github.com/Xalalau/hu3life-updated/commit/ebf8f21fb8e5da210ef325ddd0ea756f92a0bcb5)
+- [Refatorar Cornus (adaptada a codebase nova, ainda bugada além do normal)](https://github.com/Xalalau/hu3life-updated/commit/006ed173d9cb7a8d028491ea7db13ec1bfae272c)
 
 Modificações:
 - Suporte a mira de terceira pessoa do Hu3-Life;
@@ -702,6 +734,7 @@ Arquivos:
 
 Commits:
 - [Adicionado Cajado Maçom Supremo](https://github.com/Xalalau/hu3life-updated/commit/5be79127c0f55e1b68011618b25d376b01cdef01)
+- [Nerfar um pouco o ataque 1 ignorante do cajado maçom](https://github.com/Xalalau/hu3life-updated/commit/67ff55a97aa3112f388d502b6aaef7ffb97224d1)
 
 Modificações:
 - Suporte a mira de terceira pessoa do Hu3-Life;
@@ -790,6 +823,7 @@ Commits:
 - [Adicionada Latinha de Pichação](https://github.com/Xalalau/hu3life-updated/commit/86764561347eeca188e6e510772bc6a79dfc899f)
 - [Adicionar knife e deagle no fgd](https://github.com/Xalalau/hu3life-updated/commit/9b2f3de64a8106643808825c7acbcffdbdc142ed)
 - [Remover modificações do fgd, nós temos um separado](https://github.com/Xalalau/hu3life-updated/commit/9b91fc3c70679b2116f19f315cc69ea4db1b07af)
+- [Fazer ajustes para build no Windows](https://github.com/Xalalau/hu3life-updated/commit/5b33b19809bc588e0ffa6aace2e4a66c4b72e155)
 
 Modificações:
 - Suporte a mira de terceira pessoa do Hu3-Life;
@@ -858,6 +892,7 @@ Commits:
 - [Portar pipewrench](https://github.com/Xalalau/hu3life-updated/commit/e58649909d87bc825c0e262ca75e5ca2c42e5cf1)
 - [Adicionada Vassoura Piaçava](https://github.com/Xalalau/hu3life-updated/commit/1b1cd058c2371f1a503562e2e1505a3deeaa2f32)
 - [Remover modificações do fgd, nós temos um separado](https://github.com/Xalalau/hu3life-updated/commit/9b91fc3c70679b2116f19f315cc69ea4db1b07af)
+- [Fazer ajustes para build no Windows](https://github.com/Xalalau/hu3life-updated/commit/5b33b19809bc588e0ffa6aace2e4a66c4b72e155)
 
 Modificações:
 - Tempos de ações ajustados para as novas animações;
@@ -1233,6 +1268,9 @@ Arquivos:
 <summary>monster_bullchicken</summary><p>
 <br/><i>Dinossauro Cidadão Do Acre - Um habitante como qualquer outro desse estado.</i>
 
+Commits:
+- [Alterar bullsquid para ter um vômito cabuloso](https://github.com/Xalalau/hu3life-updated/commit/5d09960fd0798216aeb31061462528620355c8f4)
+
 Modificações:
 - Pancada lança os jogadores bem longe;
 - Vômito ficou rápido, grande e mais nojento.
@@ -1381,6 +1419,7 @@ Arquivos:
 
 Commits:
 - [Adicionar putas](https://github.com/Xalalau/hu3life-updated/commit/426a341aef1ffdd1fc8e8ab20b44b98ba16e9916)
+- [Fazer ajustes para build no Windows](https://github.com/Xalalau/hu3life-updated/commit/5b33b19809bc588e0ffa6aace2e4a66c4b72e155)
 
 Modificações:
 - São clones do cientista porém modificados para carregar o modelos de putas e gemerem bastante.
