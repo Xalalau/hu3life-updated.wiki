@@ -83,6 +83,7 @@ Note que para usar o ```hu3_sync_ply_var``` não basta apenas escrever essa linh
 Arquivos:
 - dlls/client.cpp
 - outros
+</p></details>
 
 <!-- ############################################################ -->
 <!-- ############################################################ -->
@@ -111,6 +112,7 @@ Retorno:
 Arquivos:
 - cl_dll/ammo.cpp
 - cl_dll/ammohistory.h
+</p></details>
 
 <!-- ################# -->
 <details>
@@ -131,7 +133,9 @@ Arquivos:
 <summary>Imprimir mensagens com códigos menos bizarros</summary><p>
 <br/><i>Facilita a impressão de mensagens client-side no console, chat ou meio da tela.</i>
 
-[Commit](https://github.com/Xalalau/hu3life-updated/commit/5d906971c594a1400b914263f2f06350c3c5ed9a)
+Commits:
+- [Implementação](https://github.com/Xalalau/hu3life-updated/commit/5d906971c594a1400b914263f2f06350c3c5ed9a)
+- [Fix declaração](https://github.com/Xalalau/hu3life-updated/commit/68ab2f2976f7b68bc90b979030424f5abbdc1f19)
 
 Modificações:
 - void hu3_mensagem( char string[], int opcao )
@@ -156,12 +160,16 @@ Arquivos:
 
 <!-- ################# -->
 
-- [Jogo alterado de Half-Life para Hu3-Life no server browser](https://github.com/Xalalau/H3LEnhanced/commit/d8f62bc2ab178dfedf2662011fe50280e0609ef5)
+- [Jogo alterado de Half-Life para Hu3-Life no server browser](https://github.com/Xalalau/hu3life-updated/commit/70ffa9042c53ec370a68af39ef317ffd27ff3344)
 
 <!-- ################# -->
 <details>
 <summary>Comando para remover armas e itens dos jogadores</summary><p>
 <br/><i>Em alguns momentos nós não podemos deixar o jogador ser mortalmente perigoso.</i>
+
+Commits:
+- [Implementação](https://github.com/Xalalau/hu3life-updated/commit/edcdb1d69228667dbf1ce53815f25bcc3464cc73)
+- [Conserto](https://github.com/Xalalau/hu3life-updated/commit/fdc52a13da69833587d15cc62aff0e6c9da10288)
 
 Modificações:
 - Remove todas as armas e itens do todos os jogadores.
@@ -170,14 +178,16 @@ Como usar:
 - ```mp_hu3_strip 1``` = remove todas as armas e itens de todos os jogadores e automaticamente volta a valer 0.
 
 Arquivos:
-- [game/server/Server.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Server.cpp);
-- [game/server/entities/player/CBasePlayer.frame.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/player/CBasePlayer.frame.cpp).
+- dlls/game.cpp
+- dlls/player.cpp
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>Modo de terceira pessoa</summary><p>
 <br/><i>Não estamos nem aí que o HL não foi projetado para a terceira pessoa!</i>
+
+[Commit](https://github.com/Xalalau/hu3life-updated/commit/eab437282dffa113e275e2be786472c2c59f19ec)
 
 Modificações:
 - Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira no ponto exato do mapa onde o jogador está olhando. Para isso, criamos os seguintes modo de uso:
@@ -197,52 +207,37 @@ Como usar:
 - ```hu3_cam_alternar``` = incrementa o valor do comando hu3_cam em 1. Este volta para 0 ao passar de 3.
 
 Arquivos:
-- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.cpp);
-- [game/server/entities/CHu3XSpot.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CHu3XSpot.h);
-- [game/server/entities/CHu3XSpot.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CHu3XSpot.cpp);
-- [game/client/input/input.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/input/input.cpp);
-- [game/client/renderer/in_camera.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/renderer/in_camera.cpp);
-- [game/client/renderer/camera.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/renderer/camera.h);
-- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.cpp);
-- [game/client/ui/hud/CHudAmmo.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.h);
-- [game/server/CServerGameInterface.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/CServerGameInterface.cpp);
-- [game/shared/entities/player/CBasePlayer.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/player/CBasePlayer.h);
-- [game/shared/entities/player/CBasePlayer.server.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/player/CBasePlayer.server.cpp);
-- [game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CBasePlayerWeapon.shared.cpp);
-- [game/shared/entities/weapons/CBarnacleGrapple.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CBarnacleGrapple.cpp);
-- [game/shared/entities/weapons/CBarnacleGrapple.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CBarnacleGrapple.h);
-- [game/shared/entities/weapons/CCrossbow.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CCrossbow.cpp);
-- [game/shared/entities/weapons/CCrossbow.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CCrossbow.h);
-- [game/shared/entities/weapons/CDisplacer.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CDisplacer.cpp);
-- [game/shared/entities/weapons/CDisplacer.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CDisplacer.h);
-- [game/shared/entities/weapons/CEgon.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CEgon.cpp);
-- [game/shared/entities/weapons/CEgon.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CEgon.h);
-- [game/shared/entities/weapons/CGauss.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGauss.cpp);
-- [game/shared/entities/weapons/CGauss.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGauss.h);
-- [game/shared/entities/weapons/CGlock.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGlock.cpp);
-- [game/shared/entities/weapons/CGlock.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CGlock.h);
-- [game/shared/entities/weapons/CHornetGun.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CHornetGun.cpp);
-- [game/shared/entities/weapons/CHornetGun.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CHornetGun.h);
-- [game/shared/entities/weapons/CM249.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CM249.cpp);
-- [game/shared/entities/weapons/CM249.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CM249.h);
-- [game/shared/entities/weapons/CMP5.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CMP5.cpp);
-- [game/shared/entities/weapons/CMP5.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CMP5.h);
-- [game/shared/entities/weapons/CPython.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CPython.cpp);
-- [game/shared/entities/weapons/CPython.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CPython.h);
-- [game/shared/entities/weapons/CShockRifle.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CShockRifle.cpp);
-- [game/shared/entities/weapons/CShockRifle.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CShockRifle.h);
-- [game/shared/entities/weapons/CShotgun.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CShotgun.cpp);
-- [game/shared/entities/weapons/CShotgun.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CShotgun.h);
-- [game/shared/entities/weapons/CSniperRifle.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CSniperRifle.cpp);
-- [game/shared/entities/weapons/CSniperRifle.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CSniperRifle.h);
-- [game/shared/entities/weapons/CSporeLauncher.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CSporeLauncher.cpp);
-- [game/shared/entities/weapons/CSporeLauncher.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CSporeLauncher.h).
+- cl_dll/camera.h
+- cl_dll/hud.h
+- cl_dll/in_camera.cpp
+- cl_dll/input.cpp
+- dlls/client.cpp
+- dlls/crossbow.cpp
+- dlls/egon.cpp
+- dlls/gauss.cpp
+- dlls/glock.cpp
+- dlls/hornetgun.cpp
+- dlls/hu3spot.cpp
+- dlls/mp5.cpp
+- dlls/player.cpp
+- dlls/player.h
+- dlls/python.cpp
+- dlls/shotgun.cpp
+- dlls/weapons.h
+- dlls/weapons_shared.cpp
+- linux/Makefile.hldll
+- projects/vs2019/hldll.vcxproj
+- projects/vs2019/hldll.vcxproj.filters
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>Modo Cooperativo</summary><p>
 <br/><i>Jogar sozinho não é bom o suficiente e depender do Sven Coop é impossível graças a nossa escolha de usar o HLEnhanced, então fomos em frente e programamos o nosso próprio modo cooperativo.</i>
+
+Commits:
+- [Base](https://github.com/Xalalau/hu3life-updated/commit/f5e09e9dd9edbb49bc610205f51cbece5446dc05)
+- [Removidos hacks de contar munição negativa](https://github.com/Xalalau/hu3life-updated/commit/dde3e18e6d2daf1b27482ec6bad2947083a78430) (bug do repositório antigo)
 
 Gestão de nomes dos jogadores:
 
@@ -277,47 +272,145 @@ Comandos (usamos nos arquivos .txt dos mapas):
 - ```coop_train_startspeed VALOR``` = Força uma velocidade inicial VALOR unidades em um coop_train_spawnpoint configurado (padrão = 200). Usamos isso no c0a0 para iniciar o movimento do trem sem prejudicar o singleplayer;
 - ```coop_force_changelevel "entidadeA;EntidadeB;Assimpordiante"``` = Força os trigger_changelevel de targetname escolhidos a se ativar imediatamente quando tocados por qualquer jogador.
 
-Arquivos (explicados, devido a complexidade desse sistema):
-- [game/server/gamerules/CHalfLifeCoop.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeCoop.cpp):
-   - Aqui fica o modo cooperativo em si.
-- [game/server/entities/triggers/CChangeLevel.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CChangeLevel.cpp):
-   - É conectada com a função ChangeLevelCoop().
-- [game/server/gamerules/CGameRules.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/CGameRules.h); e
-- [game/server/gamerules/CGameRules.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/CGameRules.cpp):
-   - Uso vazio e generalizado do changelevel do modo coop.
-- [game/server/gamerules/CHu3LifeCoop.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHu3LifeCoop.h); e
-- [game/server/gamerules/CHu3LifeCoop.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHu3LifeCoop.cpp):
-   - Guarda as variáveis do modo coop que precisam ser acessadas e modificadas em diversos arquivos.
-- [game/server/gamerules/GameRules.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/GameRules.h); e
-- [game/server/gamerules/GameRules.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/GameRules.cpp):
-   - A seleção original do modo coop foi modificada para suportar nossos códigos.
-- [game/server/entities/NPCs/CRoach.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CRoach.cpp):
-   - Uma chamada de GetLightLevel() estava crashando o modo coop e por isso foi bloqueada.
-- [game/server/entities/CWorld.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CWorld.cpp):
-   - Precache do sprite do changelevel.
-- [game/server/CGlobalState.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/CGlobalState.cpp):
-   - Desativei o keyvalue "globalname".
-- [game/server/gamerules/CHalfLifeRules.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/gamerules/CHalfLifeRules.cpp):
-   - Adicionado comando remove_in_sp.
-- [game/server/entities/plats/CFuncTrackTrain.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/plats/CFuncTrackTrain.cpp):
-   - Adicionado delay no início dos func_tracktrain ("iguala" o tempo com o singleplayer).
-- [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp):
-   - Quantidade de tripas largadas reduzidas nos NPCs para aliviar possíveis lags.
-- [game/server/entities/triggers/CFrictionModifier.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CFrictionModifier.cpp):
-   - Entidade desativada no modo cooperativo devido a bugs. Não nos interessa consertar isso.
-- [game/shared/entities/weapons/CKnife.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.cpp); e
-- [game/shared/entities/weapons/CKnife.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/weapons/CKnife.h)
-   - No cooperativo a latinha não salva o sprite selecionado após um changelevel.
-- [game/shared/entities/player/CBasePlayer.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/shared/entities/player/CBasePlayer.h);
-   - Mudança na declaração de GiveNamedItem;
-- [game/server/entities/player/CBasePlayer.weapons.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/player/CBasePlayer.weapons.cpp);
-   - Mudança na declaração de GiveNamedItem;
-   - Gambiarra no processamento de munição.
-- [game/server/Server.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Server.cpp);
-   - Declaração dos comandos de console.
-- [game/server/entities/triggers/CBaseTrigger.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CBaseTrigger.cpp); e
-- [game/server/entities/triggers/CBaseTrigger.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/triggers/CBaseTrigger.h):
-   - Tratamento especial a teletransportes que precisam carregar todos os jogadores de uma vez. Esses arquivos processam o comando "teleport_all_in_coop".
+Arquivos (explicados, devido a complexidade. Usei o ChatGPT para mapear a base antiga para a nova, pode conter erros nas explicações):
+- dlls/hlcoop_gamerules.cpp  
+  - Aqui fica o modo cooperativo em si.  
+    (equivalente a game/server/gamerules/CHalfLifeCoop.cpp)
+
+- dlls/hlcoop_gamerules.h  
+  - Cabeçalhos do modo cooperativo, exportando tipos e funções usados em vários arquivos.  
+    (equivalente a game/server/gamerules/CHalfLifeCoop.h)
+
+- dlls/hu3coop.cpp  
+  - Guarda a lógica das variáveis do modo coop que precisam ser acessadas e modificadas em diversos arquivos.  
+    (equivalente a game/server/gamerules/CHu3LifeCoop.cpp)
+
+- dlls/hu3coop.h  
+  - Declarações/estruturas do modo coop compartilhadas entre os arquivos do servidor.  
+    (equivalente a game/server/gamerules/CHu3LifeCoop.h)
+
+- dlls/gamerules.cpp  
+  - Uso vazio e generalizado do changelevel do modo coop, reaproveitado por outras regras de jogo.  
+    (equivalente a game/server/gamerules/CGameRules.cpp)
+
+- dlls/gamerules.h  
+  - Declarações das regras de jogo base com suporte ao changelevel do modo cooperativo.  
+    (equivalente a game/server/gamerules/CGameRules.h)
+
+- dlls/game.cpp  
+  - A seleção original do modo cooperativo foi modificada para suportar nossos códigos (InstallGameRules e afins).  
+  - Declaração/registro dos comandos de console relacionados ao modo cooperativo.  
+    (combina o papel de game/server/gamerules/GameRules.cpp e game/server/Server.cpp)
+
+- dlls/game.h  
+  - Cabeçalhos e forward declarations usados pela seleção de regras de jogo (inclui suporte ao modo cooperativo).  
+    (equivalente a game/server/gamerules/GameRules.h)
+
+- dlls/triggers.cpp  
+  - Implementa o changelevel integrado ao modo cooperativo, conectado com a função ChangeLevelCoop().  
+    (equivalente a game/server/entities/triggers/CChangeLevel.cpp)  
+  - Tratamento especial a teletransportes que precisam carregar todos os jogadores de uma vez, processando o comando `"teleport_all_in_coop"`.  
+    (equivalente a game/server/entities/triggers/CBaseTrigger.cpp)  
+  - Entidade de modificação de fricção desativada no modo cooperativo devido a bugs. Não nos interessa consertar isso.  
+    (equivalente a game/server/entities/triggers/CFrictionModifier.cpp)
+
+- dlls/triggers.h  
+  - Declarações das entidades de trigger usadas no modo coop (changelevel cooperativo, teleport_all_in_coop, friction desativada, etc.).  
+    (equivalente a game/server/entities/triggers/CBaseTrigger.h e CFrictionModifier.h, se existia)
+
+- dlls/world.cpp  
+  - Precache do sprite do changelevel usado no modo cooperativo.  
+    (equivalente a game/server/entities/CWorld.cpp)
+
+- dlls/cbase.h  
+  - Estruturas/base de entidades e estado global; inclui o ajuste que desativa o uso do keyvalue `"globalname"` onde ele causava problemas no modo cooperativo.  
+    (equivalente a game/server/CGlobalState.cpp)
+
+- dlls/roach.cpp  
+  - Uma chamada de `GetLightLevel()` estava crashando o modo coop e por isso foi bloqueada.  
+    (equivalente a game/server/entities/NPCs/CRoach.cpp)
+
+- dlls/combat.cpp  
+  - Quantidade de tripas largadas reduzidas nos NPCs para aliviar possíveis lags no modo cooperativo.  
+    (equivalente a game/server/entities/NPCs/CBaseMonster.combat.cpp)
+
+- dlls/plats.cpp  
+  - Adicionado delay no início dos `func_tracktrain` para "igualar" o tempo com o singleplayer no modo cooperativo.  
+    (equivalente a game/server/entities/plats/CFuncTrackTrain.cpp)
+
+- dlls/trains.h  
+  - Declarações auxiliares dos `func_tracktrain` com o delay inicial usado no modo cooperativo.  
+    (equivalente ao cabeçalho associado a CFuncTrackTrain.cpp)
+
+- dlls/singleplay_gamerules.cpp  
+  - Adicionado comando `remove_in_sp` nas regras de singleplayer.  
+    (equivalente a game/server/gamerules/CHalfLifeRules.cpp)
+
+- dlls/multiplay_gamerules.cpp  
+  - Ajustes nas regras de multiplayer para coexistir com o modo cooperativo customizado (integração com a seleção de regras em `game.cpp`).  
+    (relacionado a game/server/gamerules/GameRules.cpp, onde a seleção original foi alterada)
+
+- dlls/player.h  
+  - Mudança na declaração de `GiveNamedItem` para suportar o modo cooperativo.  
+    (equivalente a game/shared/entities/player/CBasePlayer.h)
+
+- dlls/player.cpp  
+  - Mudança na implementação de `GiveNamedItem` para suportar o modo cooperativo.  
+  - Parte da gambiarra no processamento de munição no modo cooperativo.  
+    (equivalente a game/server/entities/player/CBasePlayer.weapons.cpp)
+
+- dlls/weapons.cpp  
+  - Centraliza a lógica de armas afetada pelo modo cooperativo.  
+  - Gambiarra no processamento de munição para funcionar corretamente com o modo coop.  
+    (também equivalente a game/server/entities/player/CBasePlayer.weapons.cpp)
+
+- dlls/weapons.h  
+  - Declarações das funções/helpers de armas usadas pela gambiarra de munição no modo cooperativo.  
+    (header correspondente à mesma gambiarra de CBasePlayer.weapons.cpp)
+
+- dlls/knife.cpp  
+  - No cooperativo a latinha não salvava o sprite selecionado após um changelevel; aqui foi ajustado para garantir que o sprite correto seja restaurado.  
+    (equivalente a game/shared/entities/weapons/CKnife.cpp/.h)
+
+- dlls/glock.cpp  
+- dlls/mp5.cpp  
+- dlls/shotgun.cpp  
+- dlls/crossbow.cpp  
+- dlls/egon.cpp  
+- dlls/gauss.cpp  
+- dlls/python.cpp  
+- dlls/rpg.cpp  
+- dlls/pipewrench.cpp  
+- dlls/flyingcrowbar.cpp  
+- dlls/flyingtourossecondary.cpp  
+  - Ajustes pontuais de armas para se comportarem corretamente no modo cooperativo (integração com a lógica de munição/respawn usada em `player.cpp` e `weapons.cpp`).  
+    (não tinham entradas específicas na lista antiga; relacionados indiretamente à “gambiarra no processamento de munição”)
+
+- dlls/client.cpp  
+  - Integração do client (HUD/menus/efeitos) com o modo cooperativo, espelhando as mudanças das regras de jogo no servidor.  
+    (sem equivalente direto na lista antiga; corresponde à parte client do sistema coop)
+
+- dlls/cdll_dll.h  
+  - Definições compartilhadas entre client e servidor usadas pelos comandos e recursos do modo cooperativo.  
+    (sem equivalente direto listado, mas complementa o antigo Server.cpp)
+
+- dlls/subs.cpp  
+  - Funções auxiliares chamadas por entidades e triggers, incluindo rotinas usadas pelo modo cooperativo.  
+    (sem uma entrada explícita na lista antiga, mas faz parte da cola do sistema)
+
+- dlls/world.cpp  
+  - (já descrito acima com o precache do sprite do changelevel, mantido aqui mesmo.)
+
+Arquivos de build / projeto
+
+- linux/Makefile.hldll  
+  - Atualizado para compilar os novos arquivos (modo cooperativo, armas auxiliares, etc.) no Linux.
+
+- projects/vs2019/hldll.vcxproj  
+  - Projeto do Visual Studio atualizado para incluir os arquivos do modo cooperativo e as armas relacionadas.
+
+- projects/vs2019/hldll.vcxproj.filters  
+  - Organização dos arquivos do modo cooperativo e armas no Solution Explorer do VS2019 (apenas organização, sem efeito no runtime).
 </p></details>
 
 <!-- ############################################################ -->
@@ -329,6 +422,14 @@ Arquivos (explicados, devido a complexidade desse sistema):
 <summary>Efeitos de danos e gore</summary><p>
 <br/><i>As tripas voam enlouquecidamente pelo mapa cagando tudo de sangue..</i>
 
+Commits:
+- [Adicionado comando hu3_gore](https://github.com/Xalalau/hu3life-updated/commit/3e2cdc983a1fd6c0cb52bfd76970ec0c8932ca4c)
+- [Espirro de sangue nos aliens agora é controlado por hu3_gore](https://github.com/Xalalau/hu3life-updated/commit/c19797d750a06db67a6f84ad0888f501502127e1)
+- [Adicionar um verde escuro no sangue de vários inimigos](https://github.com/Xalalau/hu3life-updated/commit/ab960ee5db974e51d563a3117619e42ff606d0af)
+- [Dano nos aliens os faz espirrarem sangue amarelo](https://github.com/Xalalau/hu3life-updated/commit/913a128951ff3695bd13735a41c114a218101d88)
+- [NPCs podem ser arremessados ao morrerem](https://github.com/Xalalau/hu3life-updated/commit/36454a67513523c44109275ef5c5d1e62d69d796)
+- [Corrigir trecho duplicado em hu3_gore](https://github.com/Xalalau/hu3life-updated/commit/6d1181ba69a580185e3957cd2b39a430a13b03cd)
+
 Modificações:
 - A quantidade de tripas liberadas foi aumentada;
 - A quantidade de decalques de sangue posicionados foi aumentado;
@@ -338,12 +439,10 @@ Modificações:
 - Todos os inimigos ao levarem dano soltam filetes de sangue amarelo.
 
 Arquivos:
-- [game/server/Weapons.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Weapons.cpp);
-- [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp);
-- [game/server/Server.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/Server.cpp);
-- [game/server/entities/CBaseEntity.combat.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/CBaseEntity.combat.cpp);
-- [game/server/entities/NPCs/CBaseMonster.combat.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/NPCs/CBaseMonster.combat.cpp);
-- [game/server/entities/effects/CGib.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/entities/effects/CGib.cpp).
+- dlls/combat.cpp
+- dlls/game.cpp
+- dlls/util.h
+- dlls/weapons.cpp
 
 Comandos:
 
@@ -355,11 +454,13 @@ Comandos:
 <summary>Wall jumping</summary><p>
 <br/><i>Pegamos isso [daqui](http://articles.thewavelength.net/226/) e portamos para o nosso mod.</i>
 
+[Commit](https://github.com/Xalalau/hu3life-updated/commit/ce9969d47d2d38fbb7f33174690167fcd25ce48b)
+
 Modificações:
 - Ao pular contra paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular como se estive se impulsionando nela. Isso é muito interessante pois possibilita escalar becos e locais bizarros nos mapas.
 
 Arquivos:
-- [pm_shared/pm_shared.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/pm_shared/pm_shared.cpp).
+- pm_shared/pm_shared.cpp
 </p></details>
 
 <!-- ############################################################ -->
@@ -370,6 +471,10 @@ Arquivos:
 <details>
 <summary>Chat dos jogadores</summary><p>
 <br/><i>O local certo para praticar spam!</i>
+
+Commits:
+- [Base](https://github.com/Xalalau/hu3life-updated/commit/75cbbc793a9d7e7ed36305ba77b0109e59a2235e)
+- [Consertar crash](https://github.com/Xalalau/hu3life-updated/commit/bac86a31ba02336c0437810d4c89b6632b8bc605)
 
 Modificações:
 - A ideia aqui é diversificar os tipos de mensagens de chat e suas cores, que são explicadas mais abaixo;
@@ -398,16 +503,18 @@ Controle da cor:
 - Não é possível usar a cor amarela nas mensagens de função.
 
 Arquivos:
-- [game/client/ui/vgui/vgui_SpectatorPanel.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/vgui/vgui_SpectatorPanel.cpp);
-- [game/server/client.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/server/client.cpp);
-- [game/client/ui/hud/CHudSayText.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudSayText.h);
-- [game/client/ui/hud/CHudSayText.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudSayText.cpp).
+- cl_dll/saytext.cpp
+- dlls/client.cpp
 </p></details>
 
 <!-- ################# -->
 <details>
 <summary>HUD do Hu3 Suit</summary><p>
 <br/><i>O visor do Hu3 Suit jamais poderia ser igual ao do hev-suit!</i>
+
+Commits:
+- [Base](https://github.com/Xalalau/hu3life-updated/commit/ce7afedd7ac717f354e38a1642d9113ba5e878e9)
+- [Input do chat personalizado movido para posição correta](https://github.com/Xalalau/hu3life-updated/commit/458106f83d1d68ead242fa3d6748414fbddf613e)
 
 Modificações:
 - Adicionado cores branca, um tico cinza e cinza;
@@ -424,13 +531,12 @@ Modificações:
 - Inverti a ordem de exibição dos ícones de itens e armas coletados (começa por cima agora).
 
 Arquivos:
-- [common/Color.h](https://github.com/Xalalau/H3LEnhanced/blob/master/common/Color.h);
-- [game/client/ui/hud/CHudAmmo.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudAmmo.cpp);
-- [game/client/ui/hud/CHudBattery.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudBattery.cpp);
-- [game/client/ui/hud/CHudFlashlight.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudFlashlight.cpp);
-- [game/client/ui/hud/CHudHealth.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/CHudHealth.cpp);
-- [game/client/ui/hud/ammohistory.cpp](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/ammohistory.cpp);
-- [game/client/ui/hud/ammohistory.h](https://github.com/Xalalau/H3LEnhanced/blob/master/game/client/ui/hud/ammohistory.h).
+- cl_dll/ammo.cpp
+- cl_dll/ammohistory.cpp
+- cl_dll/battery.cpp
+- cl_dll/flashlight.cpp
+- cl_dll/health.cpp
+- cl_dll/hud.h
 </p></details>
 
 <!-- ################# -->
