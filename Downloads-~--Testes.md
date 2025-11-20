@@ -1,10 +1,11 @@
 O objetivo desta seção é tornar o desenvolvimento do Hu3-Life ainda mais leve e democrático!
 
-# Bibliotecas atualizadas
+# Últimas compilações
 
-- ~~[Clique aqui](http://xalalau.com/modulos/hu3-life/fake_steamcommon/download_hu3_libs.php) para obter as bibliotecas compiladas com nossos últimos commits na branch master.~~ (TO-DO: isso não existe mais)
+- Pegue em https://github.com/Xalalau/hu3life-updated/releases
 
 # Hu3-Life SDk
+
 - Um kit de desenvolvimento para o Half-Life, organizado por nós;
 - [Download](https://1drv.ms/u/c/bab1164b536c6eee/ETVAG3Ojm9ZEiovvEp1xXQoB5R8SdV6BoF4ZaqLgfad7Kw?e=GyyuqL);
 - Ele contém:
@@ -17,6 +18,7 @@ O objetivo desta seção é tornar o desenvolvimento do Hu3-Life ainda mais leve
   - Um arquivo LEIAME.
 
 # Hu3-Life_GitHub
+
 - Nosso mod de testes (NÃO É O HU3-LIFE!!!);
 - [Download](https://github.com/Xalalau/Hu3-Life_GitHub);
 - Ele possui as seguintes modificações em cima do [HLEnhanced-Game](https://github.com/SamVanheer/HLEnhanced-Game):
