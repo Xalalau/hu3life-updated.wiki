@@ -155,7 +155,9 @@ Arquivos:
 <summary>Selecionar jogadores aleatoriamente</summary><p>
 <br/><i>Uma forma segura e global de pegar jogadores aleatoriamente.</i>
 
-[Commit](https://github.com/Xalalau/hu3life-updated/commit/14b73d3f81bc32b4810eb59b64b2b31c34d351d8)
+Commits:
+- [Implementação](https://github.com/Xalalau/hu3life-updated/commit/14b73d3f81bc32b4810eb59b64b2b31c34d351d8)
+- [Consertada declaraçao de UTIL_GetRandomPLayerID()](https://github.com/Xalalau/hu3life-updated/commit/68ab2f2976f7b68bc90b979030424f5abbdc1f19)
 
 Modificações:
 int UTIL_GetRandomPLayerID();
@@ -223,7 +225,8 @@ Arquivos:
 <summary>Modo de terceira pessoa</summary><p>
 <br/><i>Não estamos nem aí que o HL não foi projetado para a terceira pessoa!</i>
 
-[Commit](https://github.com/Xalalau/hu3life-updated/commit/eab437282dffa113e275e2be786472c2c59f19ec)
+Commits:
+- [Implementação](https://github.com/Xalalau/hu3life-updated/commit/eab437282dffa113e275e2be786472c2c59f19ec)
 
 Modificações:
 - Torna a terceira pessoa utilizável "consertando" o modo como ela age e adicionando uma mira no ponto exato do mapa onde o jogador está olhando. Para isso, criamos os seguintes modo de uso:
@@ -490,7 +493,8 @@ Comandos:
 <summary>Wall jumping</summary><p>
 <br/><i>Pegamos isso [daqui](http://articles.thewavelength.net/226/) e portamos para o nosso mod.</i>
 
-[Commit](https://github.com/Xalalau/hu3life-updated/commit/ce9969d47d2d38fbb7f33174690167fcd25ce48b)
+Commits:
+- [Implementação](https://github.com/Xalalau/hu3life-updated/commit/ce9969d47d2d38fbb7f33174690167fcd25ce48b)
 
 Modificações:
 - Ao pular contra paredes e começar a escorregar por elas, o player pode, antes de tocar no chão, apertar os botões movimentação para direções diferentes e tornar a pular como se estive se impulsionando nela. Isso é muito interessante pois possibilita escalar becos e locais bizarros nos mapas.
