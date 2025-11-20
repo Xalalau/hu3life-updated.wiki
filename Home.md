@@ -23,6 +23,6 @@ Uma das razões de estarmos disponibilizando todo esse material é para que as p
 
 Contudo, caso vocês achem bugs do HL1, [os reportem aqui](https://github.com/twhl-community/halflife-updated/issues). No repositório original os consertos de vocês serão redistribuídos por todos os forks, inclusive o nosso!
 
-Conheçam mais sobre o nosso trabalho no [Facebook](https://www.facebook.com/hu3lifeoficial/), [Moddb](http://www.moddb.com/mods/hu3-life), [Steam](https://steamcommunity.com/groups/Hu3-Life) e [Discord](https://discord.gg/aKHc9XQ).
+Conheçam mais sobre o nosso trabalho no [Facebook](https://www.facebook.com/hu3lifeoficial/), [Moddb](http://www.moddb.com/mods/hu3-life), [Steam](https://steamcommunity.com/groups/Hu3-Life) e [Discord](https://discord.gg/tQpg95KhAp).
 
 Agradecemos muito aos que decidirem colaborar! (= nome nos créditos)
