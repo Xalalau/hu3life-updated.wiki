@@ -1,4 +1,7 @@
-<!-- !!! FORMATAÇÃO!!! -->
+> [!IMPORTANT]
+> **Commits mapeados até: [chore: update README](https://github.com/Xalalau/hu3life-updated/commit/c2c80532752b73d37b7e0a54d1f0579c608b9f8c)**
+
+# <!-- !!! FORMATAÇÃO!!! -->
 
 <!-- ################# -->
 <!--
@@ -16,12 +19,14 @@ Arquivos:
 -->
 
 # ![lupa](http://i.imgur.com/rzWQeHm.png) Modificações do Hu3-Life
+
 <div style="padding-left:10px">
 Bem-vindo ao arquivo de alterações do hu3life-updated! Ele visa ajudar na compreensão do projeto e navegação pelo código, além de guiar outros projetos a alcançar resultados semelhantes!<br/>
 <br/>
 Agrupamos nossas alterações em "NPCs", "Comandos", "Armas", etc. Algumas alterações mais simples estão conectadas a commits e outras mais complexas estão precedidas do caractere "▶", que é clicável e esconde ou mostra **informações diversas** como uma breve descrição das mudanças e uma lista com os arquivos alterados. De acordo com a necessidade, inserimos mais seções e detalhamento.<br/>
 <br/>
 </div>
+
 ---
 
 <!-- ############################################################ -->
